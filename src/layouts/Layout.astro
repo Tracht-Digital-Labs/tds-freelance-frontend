@@ -2,7 +2,7 @@
 import { copy } from '../data/editorial';
 import displayFont from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-opsz-normal.woff2?url';
 import { ClientRouter } from 'astro:transitions';
-import { themeBootstrapScript } from '@tracht-digital-labs/tds-shared/astro';
+import { splashScript, themeBootstrapScript } from '@tracht-digital-labs/tds-shared/astro';
 import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import '@fontsource-variable/instrument-sans/index.css';
 import '@fontsource-variable/jetbrains-mono/index.css';
@@ -203,6 +203,8 @@ const schema = {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="color-scheme" content="light dark" />
     <script is:inline set:html={themeBootstrapScript} />
+    {/* First-load splash, once per tab session (tds-shared splashScript, 2026-12-02). */}
+    <script is:inline set:html={splashScript} />
     <script
       type="application/ld+json"
       set:html={JSON.stringify(schema).replace(/</g, '\\u003c')}
