@@ -9,7 +9,11 @@ Chrome; Linux needs `npx playwright install --with-deps chromium`.
 
 - Shared TDS design is a pinned private package; never vendor its source or edit siblings.
 - All views ship complete static HTML; retain ClientRouter navigation and DE/EN parity.
-- No original PDFs, exact home address, availability, rates or unapproved references.
+- No original PDFs, exact home address, availability, rates or unapproved references. The only PDFs are the
+  project profiles printed from the site's own records at build time (`scripts/profile-pdf.mjs`, 2026-12-03).
+  Availability is asked for through the project request (`contactUrl(lang, 'project')`), never stated.
+- Statistics only through tds-shared's consent-gated `startAnalytics({ site: 'freelance' })` (2026-12-03);
+  no third-party script.
 - Keep all confidential research outside tracked files. Never publish projects automatically.
 - Use only confirmed proficiency levels. No invented metrics, quotes or customer screenshots.
 - Production goes out only on the manual Release button; never run release from a normal push.

@@ -2,8 +2,11 @@
 
 Bilingual personal portfolio and digital CV for **freelance.tracht-digital.de**.
 Astro 7.3.8 renders all public routes to HTML; the official ClientRouter handles
-client navigation, transitions and history. No application server, CMS, database,
-contact form, tracker or PDF download is included.
+client navigation, transitions and history. No application server, CMS, database
+or contact form is included: project requests open the form on tracht-digital.de.
+Since 2026-12-03 the site carries the self-hosted TDS statistics (only after
+consent in the cookie notice) and two project-profile PDFs printed from its own
+records at build time.
 
 ## Start
 

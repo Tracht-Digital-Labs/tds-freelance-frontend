@@ -6,7 +6,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
-    "build": "astro build",
+    "build": "astro build && node scripts/profile-pdf.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "type-check": "astro check",
     "test": "tsx --test tests/*.test.ts",
@@ -21,7 +21,7 @@
     "@fontsource-variable/instrument-sans": "5.2.8",
     "@fontsource-variable/jetbrains-mono": "5.2.8",
     "@tailwindcss/postcss": "4.3.3",
-    "@tracht-digital-labs/tds-shared": "^0.68.8",
+    "@tracht-digital-labs/tds-shared": "^0.68.9",
     "astro": "7.3.8",
     "tailwindcss": "4.3.3",
     "zod": "4.6.7"

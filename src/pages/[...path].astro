@@ -1,7 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import View from '../components/View.astro';
-import { allRoutes, career, projects, views } from '../data/content';
+import {
+  allRoutes,
+  career,
+  focusAreas,
+  projects,
+  views,
+} from '../data/content';
 export function getStaticPaths() {
   return allRoutes().map((route) => ({
     params: { path: route.path.replace(/^\/|\/$/g, '') || undefined },
@@ -9,15 +15,20 @@ export function getStaticPaths() {
   }));
 }
 const { lang, id, detail } = Astro.props;
+const area =
+  detail && id === 'focus'
+    ? focusAreas.find((a) => a.id === detail)
+    : undefined;
 const entry = detail
   ? id === 'career'
     ? career.find((c) => c.id === detail)
     : projects.find((p) => p.id === detail)
   : undefined;
-const title =
-  entry &&
-  `${'company' in entry ? entry.company : entry.title[lang]} · ${views.find((v) => v.id === id)!.title[lang]}`;
-const description = entry?.summary[lang];
+const title = area
+  ? area.seoTitle[lang]
+  : entry &&
+    `${'company' in entry ? entry.company : entry.title[lang]} · ${views.find((v) => v.id === id)!.title[lang]}`;
+const description = area ? area.seoDescription[lang] : entry?.summary[lang];
 ---
 
 <Layout

@@ -3,6 +3,7 @@ import { copy } from '../data/editorial';
 import {
   views,
   career,
+  focusAreas,
   projects,
   type Locale,
   type ViewId,
@@ -15,6 +16,7 @@ import ProjectsView from './views/ProjectsView.astro';
 import CertificationsView from './views/CertificationsView.astro';
 import AiView from './views/AiView.astro';
 import ContactView from './views/ContactView.astro';
+import FocusView from './views/FocusView.astro';
 interface Props {
   lang: Locale;
   view: ViewId;
@@ -25,6 +27,8 @@ const { lang, view, detail } = Astro.props;
 const page = views.find((v) => v.id === view)!;
 const entry = career.find((c) => c.id === detail);
 const project = projects.find((p) => p.id === detail);
+const area =
+  view === 'focus' ? focusAreas.find((a) => a.id === detail) : undefined;
 const intro = {
   about: copy(
     'view-curiosity-is-where-i-start-good-software-is-where-i-m-headed',
@@ -33,6 +37,7 @@ const intro = {
   career: copy('view-one-journey-many-perspectives', lang),
   skills: copy('view-the-right-tools-for-the-right-solution', lang),
   projects: copy('view-from-an-idea-to-software-that-works', lang),
+  focus: copy('view-what-you-can-book-me-for', lang),
   certifications: copy('view-learning-doesn-t-end-with-graduation', lang),
   ai: copy('view-develop-faster-decide-with-care', lang),
   contact: copy('view-good-collaboration-starts-with-a-conversation', lang),
@@ -49,10 +54,12 @@ const intro = {
         {page.title[lang]}
       </a>
       <h1 transition:name={project ? `project-${project.id}` : 'page-heading'}>
-        {detail ? (entry?.company ?? project?.title[lang]) : intro[view]}
+        {detail
+          ? (area?.name[lang] ?? entry?.company ?? project?.title[lang])
+          : intro[view]}
       </h1>
       <span class="tds-brandbar page-rule" aria-hidden="true"></span>
-      {detail ? (
+      {area ? null : detail ? (
         <p>{entry?.summary[lang] ?? project?.summary[lang]}</p>
       ) : (
         <p>{page.description[lang]}</p>
@@ -62,6 +69,7 @@ const intro = {
     {view === 'career' && <CareerView lang={lang} detail={detail} />}
     {view === 'skills' && <SkillsView lang={lang} />}
     {view === 'projects' && <ProjectsView lang={lang} detail={detail} />}
+    {view === 'focus' && <FocusView lang={lang} detail={detail} />}
     {view === 'certifications' && <CertificationsView lang={lang} />}
     {view === 'ai' && <AiView lang={lang} />}
     {view === 'contact' && <ContactView lang={lang} />}
