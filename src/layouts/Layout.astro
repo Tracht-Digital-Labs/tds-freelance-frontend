@@ -6,6 +6,7 @@ import {
   splashScript,
   themeBootstrapScript,
 } from '@tracht-digital-labs/tds-shared/astro';
+import { consentLinkMarkup } from '@tracht-digital-labs/tds-shared/dom';
 import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import '@fontsource-variable/instrument-sans/index.css';
 import '@fontsource-variable/jetbrains-mono/index.css';
@@ -356,6 +357,8 @@ const schema = {
         <a href="https://tracht-digital.de/legal/datenschutz">
           {copy('shell-privacy', lang)}
         </a>
+        {/* Withdrawing consent is as easy as giving it (Art. 7 Abs. 3 DSGVO). */}
+        <Fragment set:html={consentLinkMarkup({ lang })} />
       </div>
     </footer>
     {/* Cookie notice (2026-12-03): asks once for "Statistik", the site's own
@@ -370,7 +373,10 @@ const schema = {
       import '../scripts/client';
     </script>
     <script>
-      import { mountConsentBanner } from '@tracht-digital-labs/tds-shared/dom';
+      import {
+        mountConsentBanner,
+        mountConsentLinks,
+      } from '@tracht-digital-labs/tds-shared/dom';
       import { startAnalytics } from '@tracht-digital-labs/tds-shared/analytics';
 
       const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'de';
@@ -384,6 +390,9 @@ const schema = {
           imprintUrl: 'https://tracht-digital.de/legal/impressum',
         });
       }
+      // The footer is swapped on every ClientRouter navigation: wire its
+      // "Cookie-Einstellungen" button again each time.
+      document.addEventListener('astro:page-load', () => mountConsentLinks());
       // Starts only once "Statistik" is granted; a ClientRouter swap counts
       // as a page view (tds-shared ≥ 0.68.9).
       startAnalytics({
