@@ -115,12 +115,25 @@
   flex-wrap: wrap;
   gap: 8px;
 }
-.tech-strip > div > span {
+.tech-strip > div > span,
+.tech-strip > div > a {
   padding: 5px 14px;
   border-radius: var(--tds-radius-chip);
   background: var(--color-soft);
   font-family: var(--font-mono);
   font-size: 0.8rem;
+}
+/* The focus chips are links (2026-12-03): the pointer and keyboard see it. */
+.tech-strip > div > a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms;
+}
+.tech-strip > div > a:hover,
+.tech-strip > div > a:focus-visible {
+  text-decoration-color: currentColor;
 }
 .home-grid {
   display: grid;

@@ -9,7 +9,10 @@ import {
   validateContent,
   pathFor,
   contactUrl,
+  focusAreas,
+  views,
 } from '../src/data/content';
+import { focusProjects } from '../src/data/focusProjects';
 import { NEUTRAL_TECH, TECH_EN, techLabel } from '../src/data/techLabels';
 test('content is valid, complete and only approved projects ship', () => {
   validateContent();
@@ -21,7 +24,8 @@ test('content is valid, complete and only approved projects ship', () => {
 });
 test('each route has one language counterpart', () => {
   const routes = allRoutes();
-  assert.equal(routes.length, 116);
+  // 9 views, 4 career entries, 3 focus areas, 46 projects; DE and EN each.
+  assert.equal(routes.length, 124);
   for (const route of routes) {
     assert.ok(
       routes.some(
@@ -38,6 +42,48 @@ test('each route has one language counterpart', () => {
 test('contact destinations match the existing main-site section', () => {
   assert.equal(contactUrl('de'), 'https://tracht-digital.de/#contact');
   assert.equal(contactUrl('en'), 'https://tracht-digital.de/en/#contact');
+});
+test('a project request opens the main-site form with a freelance draft (2026-12-03)', () => {
+  const url = new URL(contactUrl('de', 'project'));
+  assert.equal(url.origin + url.pathname, 'https://tracht-digital.de/');
+  assert.equal(url.hash, '#contact');
+  assert.equal(url.searchParams.get('anlass'), 'freelance');
+  assert.ok(
+    (url.searchParams.get('anfrage') ?? '').startsWith(
+      'Projektanfrage (Freelance)\nAufgabe: ',
+    ),
+  );
+  const en = new URL(contactUrl('en', 'project'));
+  assert.equal(en.pathname, '/en/');
+  assert.ok(
+    (en.searchParams.get('anfrage') ?? '').startsWith(
+      'Project request (freelance)',
+    ),
+  );
+});
+test('titles lead with the search term and stay distinct and short', () => {
+  const titles = [
+    ...views.flatMap((v) => [v.seoTitle.de, v.seoTitle.en]),
+    ...focusAreas.flatMap((a) => [a.seoTitle.de, a.seoTitle.en]),
+  ];
+  assert.equal(new Set(titles).size, titles.length);
+  // "<title> · Julian Tracht" stays within what a result shows.
+  for (const t of titles) assert.ok(t.length + 16 <= 75, t);
+  for (const a of focusAreas)
+    for (const lang of ['de', 'en'] as const) {
+      assert.ok(a.seoDescription[lang].length <= 160, a.id);
+      assert.match(a.seoTitle[lang], /^Freelance /);
+    }
+});
+test('focus pages list matching client and employer work first', () => {
+  const dotnet = focusAreas.find((a) => a.id === 'csharp-dotnet')!;
+  const listed = focusProjects(dotnet, projects);
+  assert.ok(listed.length > 0 && listed.length <= 8);
+  assert.ok(listed.every((p) => p.tech.some((t) => dotnet.tech.includes(t))));
+  assert.ok(['client', 'employer'].includes(listed[0].kind));
+  const pm = focusAreas.find((a) => a.id === 'it-projektmanagement')!;
+  const ids = focusProjects(pm, projects).map((p) => p.id);
+  for (const id of pm.projectIds) assert.ok(ids.includes(id), id);
 });
 test('credential dates come from supplied documents', () => {
   assert.equal(

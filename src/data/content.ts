@@ -3,12 +3,14 @@ import { career } from './career';
 import { skills } from './skills';
 import { certificates } from './certificates';
 import { projects, projectSchema } from './projects';
+import { focusAreas } from './focus';
 
 export * from './locale';
 export * from './career';
 export * from './skills';
 export * from './certificates';
 export * from './projects';
+export * from './focus';
 
 export const profile = {
   name: 'Julian Tracht',
@@ -31,15 +33,23 @@ export const views = [
     id: 'home',
     paths: { de: '/', en: '/en/' },
     title: l('Start', 'Home'),
+    seoTitle: l(
+      'Freelance Fullstack-Entwickler C#/.NET & TypeScript',
+      'Freelance full-stack developer C#/.NET & TypeScript',
+    ),
     description: l(
-      'Julian Tracht: Fullstack-Entwicklung, Projektmanagement und digitale Lösungen. Persönlichkeit, Berufserfahrung und Kompetenzen im Überblick.',
-      'Meet Julian Tracht: full-stack development, project management and digital solutions. Explore his background, skills and approach.',
+      'Julian Tracht, Freelance-Entwickler für C#/.NET, TypeScript und IT-Projektmanagement: remote in ganz Deutschland, vor Ort im Raum Hamburg.',
+      'Julian Tracht, freelance developer for C#/.NET, TypeScript and IT project management: remote across Germany, on site in the Hamburg area.',
     ),
   },
   {
     id: 'about',
     paths: { de: '/ueber-mich/', en: '/en/about/' },
     title: l('Über mich', 'About me'),
+    seoTitle: l(
+      'Über mich: Freelance-Entwickler bei Hamburg',
+      'About me: freelance developer near Hamburg',
+    ),
     description: l(
       'Von LEGO Mindstorms zur Softwareentwicklung: meine Geschichte, Motivation und die Werte Qualität, Transparenz und Fairness.',
       'From LEGO Mindstorms to software development: my story, motivation and commitment to quality, transparency and fairness.',
@@ -49,6 +59,10 @@ export const views = [
     id: 'career',
     paths: { de: '/karriere/', en: '/en/career/' },
     title: l('Karriere', 'Career'),
+    seoTitle: l(
+      'Karriere: Backend, Frontend und Selbstständigkeit',
+      'Career: backend, frontend and self-employment',
+    ),
     description: l(
       'Mein beruflicher Weg: Selbstständigkeit, Backend- und Frontend-Entwicklung sowie Ausbildung zum Fachinformatiker.',
       'My professional journey through independent work, backend and frontend development, and vocational training in software development.',
@@ -58,6 +72,10 @@ export const views = [
     id: 'skills',
     paths: { de: '/faehigkeiten/', en: '/en/skills/' },
     title: l('Fähigkeiten', 'Skills'),
+    seoTitle: l(
+      'Fähigkeiten: C#, .NET, TypeScript, Vue und PHP',
+      'Skills: C#, .NET, TypeScript, Vue and PHP',
+    ),
     description: l(
       'Mein technisches Profil: Technologien, Schnittstellen, E-Commerce, Projektmanagement und Softwarequalität mit interaktiven Filtern.',
       'Explore my technical profile: technologies, APIs, e-commerce, project management and software quality, with interactive filters.',
@@ -67,15 +85,36 @@ export const views = [
     id: 'projects',
     paths: { de: '/projekte/', en: '/en/projects/' },
     title: l('Projekte', 'Projects'),
+    seoTitle: l(
+      'Projekte und Referenzen aus Beruf und Kundenarbeit',
+      'Projects and references from employment and client work',
+    ),
     description: l(
       'Individuelle Softwareentwicklung von der Anforderung bis zur Umsetzung. Ein Einblick in meine Arbeitsweise und Projektgespräche.',
       'Custom software development from requirements to implementation. Explore my working process and discuss a project.',
     ),
   },
   {
+    id: 'focus',
+    paths: { de: '/schwerpunkte/', en: '/en/focus/' },
+    title: l('Schwerpunkte', 'Focus areas'),
+    seoTitle: l(
+      'Schwerpunkte: C#/.NET, Frontend und IT-Projektmanagement',
+      'Focus areas: C#/.NET, frontend and IT project management',
+    ),
+    description: l(
+      'Wofür Sie mich als Freelancer buchen können: C#- und .NET-Entwicklung, Frontends mit TypeScript, Vue und React sowie IT-Projektmanagement.',
+      'What you can book me for as a freelancer: C# and .NET development, frontends with TypeScript, Vue and React, and IT project management.',
+    ),
+  },
+  {
     id: 'certifications',
     paths: { de: '/zertifikate/', en: '/en/certifications/' },
     title: l('Zertifikate', 'Certifications'),
+    seoTitle: l(
+      'Zertifikate in Projektmanagement, Cloud und KI',
+      'Certificates in project management, cloud and AI',
+    ),
     description: l(
       '13 Weiterbildungszertifikate in Projektmanagement, Softwareentwicklung, Cloud, Datenanalyse, KI und Sicherheit.',
       '13 learning certificates in project management, software development, cloud, data analysis, AI and security.',
@@ -85,6 +124,10 @@ export const views = [
     id: 'ai',
     paths: { de: '/ki-softwarequalitaet/', en: '/en/ai-software-quality/' },
     title: l('KI & Softwarequalität', 'AI & software quality'),
+    seoTitle: l(
+      'KI in der Softwareentwicklung: Haltung und Qualität',
+      'AI in software development: approach and quality',
+    ),
     description: l(
       'Meine Haltung zu KI in der Softwareentwicklung: schneller arbeiten, Architektur verstehen und Qualität verantwortungsvoll prüfen.',
       'My approach to AI in software development: work faster, understand the architecture and take responsibility for quality.',
@@ -94,9 +137,13 @@ export const views = [
     id: 'contact',
     paths: { de: '/kontakt/', en: '/en/contact/' },
     title: l('Kontakt', 'Contact'),
+    seoTitle: l(
+      'Projekt anfragen: Freelance-Entwickler remote und Hamburg',
+      'Request a project: freelance developer, remote and Hamburg',
+    ),
     description: l(
-      'Kontakt zu Julian Tracht für individuelle Softwareprojekte oder Jobangebote über Tracht Digital Solutions.',
-      'Contact Julian Tracht about custom software projects or job opportunities through Tracht Digital Solutions.',
+      'Projekteinsatz oder Verfügbarkeit anfragen: Julian Tracht, Freelance-Entwickler für C#/.NET, TypeScript und IT-Projektmanagement.',
+      'Request a project or ask about availability: Julian Tracht, freelance developer for C#/.NET, TypeScript and IT project management.',
     ),
   },
 ] as const;
@@ -104,8 +151,43 @@ export type ViewId = (typeof views)[number]['id'];
 export function pathFor(id: ViewId, lang: Locale) {
   return views.find((v) => v.id === id)!.paths[lang];
 }
-export function contactUrl(lang: Locale) {
-  return `https://tracht-digital.de/${lang === 'en' ? 'en/' : ''}#contact`;
+/**
+ * Where a visitor reaches Julian: the contact form on tracht-digital.de.
+ *
+ * `project` (2026-12-03) opens it with a freelance project request: the
+ * landing site reads `anfrage` into the message field (its
+ * `lib/quoteRequest.ts`) and `anlass=freelance` preselects the reason
+ * "Projekteinsatz als Freelancer". The visitor fills in the blanks and sends
+ * it; asking about availability is part of that request, since the site
+ * states none. `general` is the plain contact section.
+ */
+export type ContactPurpose = 'project' | 'general';
+const projectRequest = l(
+  [
+    'Projektanfrage (Freelance)',
+    'Aufgabe: ',
+    'Start und Dauer: ',
+    'Remote oder vor Ort (Ort): ',
+    'Technik: ',
+    'Umfang (Tage pro Woche): ',
+  ].join('\n'),
+  [
+    'Project request (freelance)',
+    'Task: ',
+    'Start and duration: ',
+    'Remote or on site (location): ',
+    'Technology: ',
+    'Workload (days per week): ',
+  ].join('\n'),
+);
+export function contactUrl(lang: Locale, purpose: ContactPurpose = 'general') {
+  const base = `https://tracht-digital.de/${lang === 'en' ? 'en/' : ''}`;
+  if (purpose === 'general') return `${base}#contact`;
+  const query = new URLSearchParams({
+    anfrage: projectRequest[lang],
+    anlass: 'freelance',
+  });
+  return `${base}?${query}#contact`;
 }
 export function validateContent() {
   for (const [name, items] of Object.entries({
@@ -126,6 +208,20 @@ export function validateContent() {
     )
       throw new Error(`Unknown career reference: ${project.id}`);
   }
+  for (const area of focusAreas) {
+    for (const id of area.careerIds)
+      if (!career.some((c) => c.id === id))
+        throw new Error(`Unknown career in focus ${area.id}: ${id}`);
+    for (const id of area.projectIds)
+      if (!projects.some((p) => p.id === id))
+        throw new Error(`Unknown project in focus ${area.id}: ${id}`);
+    for (const id of area.certificateIds)
+      if (!certificates.some((c) => c.id === id))
+        throw new Error(`Unknown certificate in focus ${area.id}: ${id}`);
+  }
+  const focusIds = focusAreas.map((a) => a.id);
+  if (new Set(focusIds).size !== focusIds.length)
+    throw new Error('Duplicate focus ID');
   const paths = views.flatMap((v) => Object.values(v.paths));
   if (new Set(paths).size !== paths.length) throw new Error('Duplicate route');
 }
@@ -144,6 +240,14 @@ export const allRoutes = () => [
       lang,
       id: 'career' as const,
       detail: c.id,
+    })),
+  ),
+  ...focusAreas.flatMap((a) =>
+    (['de', 'en'] as const).map((lang) => ({
+      path: `${pathFor('focus', lang)}${a.id}/`,
+      lang,
+      id: 'focus' as const,
+      detail: a.id,
     })),
   ),
   ...projects.flatMap((p) =>

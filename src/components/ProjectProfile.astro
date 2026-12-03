@@ -1,0 +1,284 @@
+---
+/**
+ * The project profile (2026-12-03): the document agencies and hiring teams
+ * ask for, printed to `/julian-tracht-projektprofil-{de,en}.pdf` at build
+ * time (`scripts/profile-pdf.mjs`). Built only from the records the site
+ * shows, so it can never say more than the portfolio does: no address,
+ * availability or rate, and not the original CV.
+ */
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
+import '@fontsource-variable/instrument-sans/index.css';
+import {
+  career,
+  categories,
+  certificates,
+  education,
+  focusAreas,
+  pathFor,
+  profile,
+  projects,
+  skills,
+  views,
+  type Locale,
+} from '../data/content';
+import { techLabel } from '../data/techLabels';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const site = 'https://freelance.tracht-digital.de';
+const home = views.find((v) => v.id === 'home')!;
+const t = (de: string, en: string) => (lang === 'de' ? de : en);
+// Employment first (the C#/.NET and Vue work agencies match against), then clients.
+const selected = [
+  ...projects.filter((p) => p.kind === 'employer'),
+  ...projects.filter((p) => p.kind === 'client'),
+];
+const skillGroups = Object.entries(categories).map(([key, label]) => ({
+  label: label[lang],
+  names: skills
+    .filter((s) => s.category === key)
+    .map((s) => s.name[lang])
+    .sort((a, b) => a.localeCompare(b, lang)),
+}));
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{t('Projektprofil', 'Project profile')} · {profile.name}</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>{profile.name}</h1>
+        <p class="role">
+          {t(
+            'Freelance-Entwickler · C#/.NET, TypeScript, IT-Projektmanagement',
+            'Freelance developer · C#/.NET, TypeScript, IT project management',
+          )}
+        </p>
+        <p>{home.description[lang]}</p>
+      </div>
+      <ul class="contact">
+        <li>{profile.email}</li>
+        <li>{profile.phone}</li>
+        <li>
+          <a href={site + pathFor('home', lang)}>freelance.tracht-digital.de</a>
+        </li>
+        <li>
+          <a href={profile.linkedin}>LinkedIn</a> ·{' '}
+          <a href={profile.github}>GitHub</a>
+        </li>
+        <li>
+          {t(
+            'Remote in Deutschland · vor Ort Raum Hamburg',
+            'Remote in Germany · on site Hamburg area',
+          )}
+        </li>
+      </ul>
+    </header>
+
+    <section>
+      <h2>{t('Schwerpunkte', 'Focus areas')}</h2>
+      {focusAreas.map((a) => (
+        <article>
+          <h3>{a.name[lang]}</h3>
+          <p>{a.lead[lang]}</p>
+        </article>
+      ))}
+    </section>
+
+    <section>
+      <h2>{t('Berufliche Stationen', 'Professional experience')}</h2>
+      {career.map((c) => (
+        <article>
+          <h3>
+            {c.company} <span>{c.period[lang]}</span>
+          </h3>
+          <p class="sub">{c.role[lang]}</p>
+          <ul>
+            {c.tasks.map((task) => (
+              <li>{task[lang]}</li>
+            ))}
+          </ul>
+          <p class="tech">
+            {c.tech.map((x) => techLabel(x, lang)).join(' · ')}
+          </p>
+        </article>
+      ))}
+    </section>
+
+    <section>
+      <h2>{t('Ausgewählte Projekte', 'Selected projects')}</h2>
+      {selected.map((p) => (
+        <article>
+          <h3>{p.title[lang]}</h3>
+          <p class="sub">{p.role[lang]}</p>
+          <p>{p.summary[lang]}</p>
+          <p class="tech">
+            {p.tech.map((x) => techLabel(x, lang)).join(' · ')}
+          </p>
+        </article>
+      ))}
+    </section>
+
+    <section>
+      <h2>{t('Kenntnisse', 'Skills')}</h2>
+      <dl class="skills">
+        {skillGroups.map((g) => (
+          <>
+            <dt>{g.label}</dt>
+            <dd>{g.names.join(', ')}</dd>
+          </>
+        ))}
+      </dl>
+    </section>
+
+    <section>
+      <h2>{t('Ausbildung und Weiterbildung', 'Education and courses')}</h2>
+      <ul>
+        {education.map((e) => (
+          <li>
+            {e.period}: {e.title[lang]}, {e.institution}
+          </li>
+        ))}
+        {certificates.map((c) => (
+          <li>
+            {c.date.slice(0, 7)}: {c.title} ({c.issuer})
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <footer>
+      {t('Stand', 'As of')} {new Date().toISOString().slice(0, 7)} ·{' '}
+      {t(
+        'Projekte, Stationen und Zertifikate wie auf',
+        'Projects, positions and certificates as on',
+      )}{' '}
+      freelance.tracht-digital.de
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  @page {
+    size: A4;
+    margin: 16mm 15mm;
+  }
+  :root {
+    --ink: #050f68;
+    --accent: #a4153f;
+    --muted: #555a75;
+    --line: #dcdce6;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0 auto;
+    max-width: 180mm;
+    color: #1c1f33;
+    font:
+      10pt/1.45 'Instrument Sans Variable',
+      Arial,
+      sans-serif;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: 'Bricolage Grotesque Variable', Arial, sans-serif;
+    color: var(--ink);
+    margin: 0;
+  }
+  h1 {
+    font-size: 24pt;
+  }
+  h2 {
+    margin: 18px 0 8px;
+    padding-bottom: 4px;
+    font-size: 13pt;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 {
+    font-size: 10.5pt;
+  }
+  h3 span {
+    float: right;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  p {
+    margin: 2px 0 6px;
+  }
+  a {
+    color: var(--ink);
+  }
+  header {
+    display: grid;
+    grid-template-columns: 1fr 62mm;
+    gap: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .role {
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .contact {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 9pt;
+  }
+  .contact li {
+    margin-bottom: 3px;
+  }
+  article {
+    margin-bottom: 9px;
+    break-inside: avoid;
+  }
+  .sub {
+    color: var(--muted);
+    font-style: italic;
+  }
+  .tech {
+    font-size: 8.5pt;
+    color: var(--muted);
+  }
+  ul {
+    margin: 2px 0 4px;
+    padding-left: 16px;
+  }
+  .skills {
+    display: grid;
+    grid-template-columns: 45mm 1fr;
+    gap: 4px 12px;
+    margin: 0;
+  }
+  .skills dt {
+    font-weight: 600;
+  }
+  .skills dd {
+    margin: 0;
+  }
+  h2 {
+    break-after: avoid;
+  }
+  .skills dt,
+  .skills dd {
+    break-inside: avoid;
+  }
+  footer {
+    margin-top: 18px;
+    padding-top: 6px;
+    border-top: 1px solid var(--line);
+    font-size: 8pt;
+    color: var(--muted);
+  }
+</style>

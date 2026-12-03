@@ -439,10 +439,6 @@
     "de": "Farbschema wechseln",
     "en": "Change colour theme"
   },
-  "shell-get-in-touch": {
-    "de": "Kontakt aufnehmen",
-    "en": "Get in touch"
-  },
   "shell-navigation": {
     "de": "Navigation",
     "en": "Navigation"
@@ -506,5 +502,57 @@
   "view-projects-count": {
     "de": "Projekte",
     "en": "projects"
+  },
+  "view-what-you-can-book-me-for": {
+    "de": "Wofür Sie mich buchen können",
+    "en": "What you can book me for"
+  },
+  "view-focus-projects": {
+    "de": "Projekte zu diesem Schwerpunkt",
+    "en": "Projects in this area"
+  },
+  "view-focus-career": {
+    "de": "Stationen",
+    "en": "Positions"
+  },
+  "view-focus-certificates": {
+    "de": "Weiterbildungen",
+    "en": "Courses"
+  },
+  "view-focus-questions": {
+    "de": "Häufige Fragen",
+    "en": "Frequently asked questions"
+  },
+  "view-request-project": {
+    "de": "Projekt anfragen",
+    "en": "Request a project"
+  },
+  "view-request-availability": {
+    "de": "Verfügbarkeit anfragen",
+    "en": "Ask about availability"
+  },
+  "view-request-project-text": {
+    "de": "Aufgabe, Start, Dauer und Einsatzort eintragen. Ich antworte mit meiner Verfügbarkeit.",
+    "en": "Enter the task, start, duration and location. I reply with my availability."
+  },
+  "view-project-profile-pdf": {
+    "de": "Projektprofil als PDF",
+    "en": "Project profile as PDF"
+  },
+  "view-for-freelance-projects": {
+    "de": "Für Projekteinsätze",
+    "en": "For freelance projects"
+  },
+  "view-more-focus": {
+    "de": "Alle Schwerpunkte",
+    "en": "All focus areas"
+  },
+  "view-project-profile-text": {
+    "de": "Rolle, Schwerpunkte, Stationen und Projekte zum Weitergeben an Ihr Team.",
+    "en": "Role, focus areas, positions and projects to pass on to your team."
+  },
+  "view-download": {
+    "de": "Herunterladen",
+    "en": "Download"
   }
 }

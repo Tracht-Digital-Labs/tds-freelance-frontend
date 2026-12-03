@@ -1,7 +1,9 @@
 # Security and privacy
 
-No application backend, contact handling, analytics, advertising or external
-scripts are deployed. Public business contact links are intentional. Search and
+No application backend, contact handling, advertising or external scripts are
+deployed. The TDS statistics beacon (tds-shared) runs only after consent to
+"Statistik" and sends to api.tracht-digital.de, which the CSP allows in
+`connect-src`. Public business contact links are intentional. Search and
 filtering run locally; gallery content is static. Original PDFs and unapproved
 research are excluded from source and output.
 

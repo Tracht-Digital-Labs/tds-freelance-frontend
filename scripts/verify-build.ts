@@ -7,6 +7,14 @@ const origin = 'https://freelance.tracht-digital.de';
 const routes = allRoutes();
 const sitemap = await readFile('dist/sitemap.xml', 'utf8');
 const titles = new Set<string>();
+// The only PDFs the site may serve: the project profile printed from its own
+// records at build time (2026-12-03). Original CVs and certificates never.
+const PROFILE_PDFS = [
+  '/julian-tracht-projektprofil-de.pdf',
+  '/julian-tracht-projektprofil-en.pdf',
+];
+const isProfilePdf = (href: string) =>
+  PROFILE_PDFS.includes(href.split('#')[0].split('?')[0]);
 for (const route of routes) {
   const html = await readFile(join('dist', route.path, 'index.html'), 'utf8');
   const $ = load(html);
@@ -27,7 +35,10 @@ for (const route of routes) {
     JSON.parse($(node).text());
   for (const node of $('a[href],img[src],link[rel=stylesheet]').toArray()) {
     const href = $(node).attr('href') ?? $(node).attr('src')!;
-    assert.ok(!href.toLowerCase().includes('.pdf'), `PDF exposed: ${href}`);
+    assert.ok(
+      isProfilePdf(href) || !href.toLowerCase().includes('.pdf'),
+      `PDF exposed: ${href}`,
+    );
     if (href.startsWith('/') && !href.startsWith('//')) {
       const path = href.split('#')[0].split('?')[0];
       if (!path) continue;
@@ -52,7 +63,11 @@ async function files(dir: string): Promise<string[]> {
 let js = 0,
   css = 0;
 for (const file of await files('dist')) {
-  assert.ok(!/\.pdf$/i.test(file));
+  const served = '/' + file.slice('dist'.length + 1).replace(/\\/g, '/');
+  assert.ok(
+    !/\.pdf$/i.test(file) || isProfilePdf(served),
+    `PDF in build: ${file}`,
+  );
   const size = (await stat(file)).size;
   if (file.endsWith('.js')) js += size;
   if (file.endsWith('.css')) css += size;
@@ -66,6 +81,11 @@ assert.ok(
 );
 assert.ok(await stat('dist/images/og-de.png'));
 assert.ok(await stat('dist/images/og-en.png'));
+for (const pdf of PROFILE_PDFS)
+  assert.ok(
+    ((await stat(join('dist', pdf)).catch(() => null))?.size ?? 0) > 10_000,
+    `Profile PDF missing: ${pdf}`,
+  );
 console.log(
-  `Verified ${routes.length} static routes, metadata, language pairs, internal assets and PDF exclusion. JS: ${js} bytes; CSS: ${css} bytes.`,
+  `Verified ${routes.length} static routes, metadata, language pairs, internal assets and PDF exclusion (only the ${PROFILE_PDFS.length} profile PDFs). JS: ${js} bytes; CSS: ${css} bytes.`,
 );

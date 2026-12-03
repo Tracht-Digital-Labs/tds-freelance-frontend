@@ -10,7 +10,16 @@ Both translations must be nonempty. Do not add locale branching to route generat
 ## Profile and story
 
 Profile contains public business contacts only. Never add a private street address,
-rates, availability, invented career facts or CV download. Story facts: Mindstorms
+rates, availability, invented career facts or the original CV. The project profile
+(`components/ProjectProfile.astro`, printed to `/julian-tracht-projektprofil-{de,en}.pdf`)
+is built from these records only. Availability is requested, not stated.
+
+## Focus areas
+
+`src/data/focus.ts` (2026-12-03) holds the three areas freelance clients search for. Every
+sentence restates a fact from career, projects or certificates; projects are matched by
+tag (`focusProjects.ts`), positions and certificates by id, and `validateContent`
+rejects an unknown id. Titles lead with the search term ("Freelance …"). Story facts: Mindstorms
 NXT, C++ at twelve, self-taught Batch/Java, Raspberry Pi, private development and music.
 Legal pages remain links to the main domain; do not duplicate legal texts.
 

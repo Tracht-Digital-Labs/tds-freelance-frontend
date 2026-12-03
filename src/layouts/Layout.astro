@@ -2,12 +2,16 @@
 import { copy } from '../data/editorial';
 import displayFont from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-opsz-normal.woff2?url';
 import { ClientRouter } from 'astro:transitions';
-import { splashScript, themeBootstrapScript } from '@tracht-digital-labs/tds-shared/astro';
+import {
+  splashScript,
+  themeBootstrapScript,
+} from '@tracht-digital-labs/tds-shared/astro';
 import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import '@fontsource-variable/instrument-sans/index.css';
 import '@fontsource-variable/jetbrains-mono/index.css';
 import '../styles/global.css';
 import {
+  focusAreas,
   profile,
   projects,
   views,
@@ -37,11 +41,16 @@ const other = lang === 'de' ? 'en' : 'de';
 const path = page.paths[lang] + (detail ? `${detail}/` : '');
 const alternate = page.paths[other] + (detail ? `${detail}/` : '');
 const canonical = new URL(path, Astro.site).href;
-const pageTitle =
-  title ?? (view === 'home' ? profile.role[lang] : page.title[lang]);
+// Search term first (2026-12-03): "Freelance … C#/.NET" is what a hiring
+// team types, the navigation word ("Start") is not.
+const pageTitle = title ?? page.seoTitle[lang];
 const desc = description ?? page.description[lang];
 const currentProject =
   view === 'projects' ? projects.find((p) => p.id === detail) : undefined;
+const currentFocus =
+  view === 'focus' ? focusAreas.find((a) => a.id === detail) : undefined;
+/** What the person offers, from the focus areas' own tags. */
+const knowsAbout = [...new Set(focusAreas.flatMap((a) => a.tech))];
 
 const schema = {
   '@context': 'https://schema.org',
@@ -54,8 +63,19 @@ const schema = {
       url: Astro.site?.href,
       image: new URL('/images/julian-840.webp', Astro.site).href,
       sameAs: [profile.github, profile.linkedin, profile.freelancermap],
+      knowsAbout,
+      hasOccupation: {
+        '@type': 'Occupation',
+        name:
+          lang === 'de'
+            ? 'Freelance-Softwareentwickler'
+            : 'Freelance software developer',
+        occupationLocation: { '@type': 'Country', name: 'DE' },
+        skills: knowsAbout.join(', '),
+      },
       worksFor: {
         '@type': 'Organization',
+        '@id': 'https://tracht-digital.de/#organization',
         name: profile.company,
         url: 'https://tracht-digital.de',
       },
@@ -102,6 +122,20 @@ const schema = {
           },
         ]
       : []),
+    ...(currentFocus
+      ? [
+          {
+            '@type': 'FAQPage',
+            '@id': `${canonical}#faq`,
+            inLanguage: lang,
+            mainEntity: currentFocus.faq.map((item) => ({
+              '@type': 'Question',
+              name: item.question[lang],
+              acceptedAnswer: { '@type': 'Answer', text: item.answer[lang] },
+            })),
+          },
+        ]
+      : []),
     ...(view === 'home'
       ? []
       : [
@@ -125,7 +159,7 @@ const schema = {
                     {
                       '@type': 'ListItem',
                       position: 3,
-                      name: pageTitle,
+                      name: currentFocus?.name[lang] ?? pageTitle,
                       item: canonical,
                     },
                   ]
@@ -258,10 +292,12 @@ const schema = {
         </button>
         <a
           class="contact-top"
-          href={contactUrl(lang)}
-          aria-label={copy('shell-get-in-touch', lang)}
+          href={contactUrl(lang, 'project')}
+          data-track="freelance-request-header"
         >
-          <span class="contact-label">{copy('shell-get-in-touch', lang)}</span>{' '}
+          <span class="contact-label">
+            {copy('view-request-project', lang)}
+          </span>{' '}
           <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -322,8 +358,39 @@ const schema = {
         </a>
       </div>
     </footer>
+    {/* Cookie notice (2026-12-03): asks once for "Statistik", the site's own
+        statistics and nothing else. `transition:persist` keeps the open
+        notice across ClientRouter swaps. */}
+    <div
+      data-consent-host
+      style="display: contents"
+      transition:persist="consent"
+    ></div>
     <script>
       import '../scripts/client';
+    </script>
+    <script>
+      import { mountConsentBanner } from '@tracht-digital-labs/tds-shared/dom';
+      import { startAnalytics } from '@tracht-digital-labs/tds-shared/analytics';
+
+      const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'de';
+      const host = document.querySelector<HTMLElement>('[data-consent-host]');
+      if (host) {
+        mountConsentBanner({
+          host,
+          lang,
+          categories: ['analytics'],
+          privacyUrl: 'https://tracht-digital.de/legal/datenschutz',
+          imprintUrl: 'https://tracht-digital.de/legal/impressum',
+        });
+      }
+      // Starts only once "Statistik" is granted; a ClientRouter swap counts
+      // as a page view (tds-shared ≥ 0.68.9).
+      startAnalytics({
+        site: 'freelance',
+        lang,
+        endpoint: 'https://api.tracht-digital.de/analytics',
+      });
     </script>
   </body>
 </html>

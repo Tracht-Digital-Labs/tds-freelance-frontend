@@ -1,10 +1,6 @@
 ---
 import { copy } from '../../data/editorial';
-import {
-  profile,
-  contactUrl,
-  type Locale,
-} from '../../data/content';
+import { profile, contactUrl, type Locale } from '../../data/content';
 
 interface Props {
   lang: Locale;
@@ -14,7 +10,11 @@ const { lang } = Astro.props;
 
 <>
   <section class="contact-grid">
-    <a class="contact-card navy" href={contactUrl(lang)}>
+    <a
+      class="contact-card navy"
+      href={contactUrl(lang, 'project')}
+      data-track="freelance-request-contact"
+    >
       <span class="tiny-label">
         {copy('view-for-businesses-clients', lang)}
       </span>
@@ -28,9 +28,13 @@ const { lang } = Astro.props;
       <span class="contact-arrow" aria-hidden="true">
         ↗
       </span>
-      <span class="card-link">Tracht Digital Solutions</span>
+      <span class="card-link">{copy('view-request-availability', lang)}</span>
     </a>
-    <a class="contact-card rose" href={contactUrl(lang)}>
+    <a
+      class="contact-card rose"
+      href={contactUrl(lang)}
+      data-track="freelance-contact-recruiter"
+    >
       <span class="tiny-label">
         {copy('view-for-recruiters-employers', lang)}
       </span>
@@ -49,9 +53,7 @@ const { lang } = Astro.props;
   </section>
   <section class="contact-details">
     <div>
-      <span class="tiny-label">
-        {copy('view-connect-directly', lang)}
-      </span>
+      <span class="tiny-label">{copy('view-connect-directly', lang)}</span>
       <h2>Julian Tracht</h2>
       <p>
         Tracht Digital Solutions
@@ -60,7 +62,16 @@ const { lang } = Astro.props;
       </p>
     </div>
     <div>
-      <a href={`mailto:${profile.email}`}>{profile.email} ↗</a>
+      <a href={`mailto:${profile.email}`} data-track="freelance-mail">
+        {profile.email} ↗
+      </a>
+      <a
+        href={`/julian-tracht-projektprofil-${lang}.pdf`}
+        data-track="freelance-profile-pdf"
+        download
+      >
+        {copy('view-project-profile-pdf', lang)} ↓
+      </a>
       <a href="tel:+4941518788264">
         {copy('view-phone', lang)}: {profile.phone} ↗
       </a>
