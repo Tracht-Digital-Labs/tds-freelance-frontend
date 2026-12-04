@@ -51,6 +51,9 @@ Only manual `release.yml` publishes `release` and calls a hosting webhook.
    the released SHA, then smoke-tests all sitemap routes for substantive HTML.
 5. Inspect mobile/desktop and contact/legal destinations on the live domain.
    A published release branch alone is **not** a successful deployment.
+6. Tell Bing and the other IndexNow engines about the live pages: `npm run indexnow`
+   (all sitemap URLs; `-- --dry-run` lists them, `-- <url> …` sends only those). The key
+   is `public/<key>.txt`, public by design. Manual on purpose, never part of the build.
 
 ## Failure and rollback
 
