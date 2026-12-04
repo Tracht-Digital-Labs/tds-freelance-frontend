@@ -14,6 +14,7 @@
     "test:e2e": "playwright test",
     "quality": "npm run type-check && npm test && npm run build && npm run verify && npm run test:e2e",
     "audit:perf": "node scripts/performance.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "format": "prettier --write ."
   },
   "dependencies": {
