@@ -50,15 +50,25 @@ test('navigation is client-side, history works, language and theme persist', asy
     'data-current',
     'de',
   );
+  // The URL and h1 can already show the new page while the view transition
+  // still holds the old header; an element detached by that swap reads its
+  // translate as "" (CI flake 2026-12-03). Wait for the transition to end and
+  // measure only a connected thumb.
+  await page.waitForFunction(
+    () => !document.documentElement.hasAttribute('data-astro-transition'),
+  );
   await thumb.evaluate((el) =>
     Promise.all(el.getAnimations().map((a) => a.finished)),
   );
-  const before = await thumb.evaluate((el) => getComputedStyle(el).translate);
+  const translate = () =>
+    thumb.evaluate((el) =>
+      el.isConnected ? getComputedStyle(el).translate : '',
+    );
+  await expect.poll(translate).not.toBe('');
+  const before = await translate();
   await page.locator('[data-locale="en"]').hover();
   await page.waitForTimeout(300);
-  expect(await thumb.evaluate((el) => getComputedStyle(el).translate)).toBe(
-    before,
-  );
+  expect(await translate()).toBe(before);
   await page.locator('[data-locale="en"]').click();
   await expect(page).toHaveURL(/\/en\/career\/amotiq\/$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
