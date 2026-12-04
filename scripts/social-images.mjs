@@ -54,9 +54,8 @@ h2 { font-family: D; font-weight: 600; font-size: 31px; letter-spacing: -0.015em
 .foot { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 1px solid #e3e0d8; font-family: M; font-size: 17px; color: #6b6b66; letter-spacing: 0.04em; }
 .foot span:first-child { color: #820933; text-transform: uppercase; letter-spacing: 0.1em; }
 .stage { position: relative; overflow: hidden; background: #050f68; }
-.type { position: absolute; left: 22px; top: 6px; font-family: D; font-weight: 800; font-size: 220px; line-height: 1; letter-spacing: -0.08em; color: #ffffff14; }
 .orbit { position: absolute; right: 0; bottom: 0; width: 96%; aspect-ratio: 1; border-radius: 100% 0 0 0; background: #820933; }
-img { position: absolute; right: 0; bottom: 0; width: 100%; height: 560px; object-fit: contain; object-position: right bottom; }
+img { position: absolute; top: 40px; left: 40px; width: 330px; height: 510px; object-fit: cover; object-position: 50% 10%; border-radius: 6px; }
 </style></head><body>
 <div class="spine"></div>
 <div class="copy">
@@ -66,7 +65,7 @@ img { position: absolute; right: 0; bottom: 0; width: 100%; height: 560px; objec
   <h2>${role}</h2>
   <div class="foot"><span>${values}</span><span>freelance.tracht-digital.de</span></div>
 </div>
-<div class="stage"><span class="type">JT</span><div class="orbit"></div><img src="${portrait}" alt=""></div>
+<div class="stage"><div class="orbit"></div><img src="${portrait}" alt=""></div>
 </body></html>`;
 
 await mkdir('public/images', { recursive: true });
