@@ -58,8 +58,7 @@
   border-radius: var(--tds-radius-card);
   background: var(--color-surface-navy);
 }
-/* Constructed quarter circle in the brand's second colour; the photo lies on
-   it and leaves its edge visible to the right and below. */
+/* Constructed quarter circle behind the shoulder, in the brand's second colour. */
 .portrait-orbit {
   position: absolute;
   right: 0;
@@ -69,17 +68,14 @@
   border-radius: 100% 0 0 0;
   background: var(--jt-bordeaux);
 }
-/* The photo brings its own pale backdrop, so it sits as a framed picture
-   inside the navy stage rather than as a cut-out. */
 .portrait-stage > img {
   position: absolute;
-  top: 22px;
-  left: 22px;
-  width: calc(100% - 66px);
-  height: calc(100% - 118px);
-  object-fit: cover;
-  object-position: 50% 10%;
-  border-radius: var(--tds-radius-card);
+  right: 0;
+  bottom: 74px;
+  width: 100%;
+  height: calc(100% - 96px);
+  object-fit: contain;
+  object-position: right bottom;
   z-index: 1;
 }
 .portrait-caption {
