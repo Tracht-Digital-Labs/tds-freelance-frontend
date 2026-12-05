@@ -32,10 +32,9 @@ navigation replaces the sidebar. Actions and controls are at least 44px high.
 Dialogs use `margin:auto`, native focus trapping, Escape, a labeled close button
 and native focus return. Filtering uses accessible controls and live result counts.
 
-The portrait is a square photo with its own pale backdrop (2026-12-04). It sits
-as a framed picture inside the navy stage, inset 22px at top and left, and
-covers part of the quarter circle so its edge shows to the right and below. The
-caption is a separate solid band. Navigation and the values block share one sticky container
+The portrait is right-aligned inside its frame: its existing cut edge
+coincides with the frame edge. The original photo is unchanged. The caption is
+a separate solid band. Navigation and the values block share one sticky container
 with bounded height so they cannot scroll over one another; short desktop
 viewports may scroll the sidebar internally.
 
