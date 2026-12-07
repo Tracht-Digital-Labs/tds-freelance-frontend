@@ -385,7 +385,9 @@ const schema = {
         mountConsentBanner({
           host,
           lang,
-          categories: ['analytics'],
+          // 'functional' (Komfort): the splash remembers for 30 days that it
+          // was shown (tds-shared splashScript, 2026-12-07).
+          categories: ['functional', 'analytics'],
           privacyUrl: 'https://tracht-digital.de/legal/datenschutz',
           imprintUrl: 'https://tracht-digital.de/legal/impressum',
         });
