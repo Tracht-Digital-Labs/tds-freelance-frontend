@@ -202,7 +202,7 @@ export const skillTree: [SkillCategory, [SkillSubgroup, SkillInput[]][]][] = [
           ['CSV', 'tabellen tables import export datenformat data format'],
           [
             'Excel',
-            'tabellen spreadsheet tables reporting statistik import export',
+            'tabellen spreadsheet tables reporting statistik import export excel-tools modernisierung formeln auswertung datenanalyse data analysis',
           ],
         ],
       ],

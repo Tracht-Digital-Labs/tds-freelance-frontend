@@ -36,6 +36,10 @@ export const career = z.array(careerSchema).parse([
         'Shop-Systeme weiterentwickeln, Plugins und Designs erstellen sowie PIM- und ERP-Systeme anbinden.',
         'Develop shop systems, build plugins and designs, and integrate PIM and ERP systems.',
       ),
+      l(
+        'Excel-Tools modernisieren und neu erstellen, Daten analysieren und große Datenmengen verarbeiten.',
+        'Modernise and build Excel tools, analyse data and process large data sets.',
+      ),
     ],
     tech: [
       'WooCommerce',
@@ -44,6 +48,7 @@ export const career = z.array(careerSchema).parse([
       'TYPO3',
       'KNIME',
       'n8n',
+      'Excel',
       'Astro',
       'React',
       'Projektmanagement',
