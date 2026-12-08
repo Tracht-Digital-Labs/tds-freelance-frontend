@@ -60,7 +60,7 @@ export const focusAreas = z.array(focusSchema).parse([
       'Freelance developer for C#, .NET and ASP.NET Core: backend, APIs and desktop software, remote across Germany or on site in the Hamburg area.',
     ),
     lead: l(
-      'Ich entwickle als Freelancer Backend- und Desktop-Software mit C# und .NET, remote für Teams in ganz Deutschland und vor Ort im Raum Hamburg. C# schreibe ich seit 2018: in der Ausbildung bei PAV Card für Web-, Backend- und WPF-Anwendungen, von 11/2023 bis 06/2024 als Backend-Entwickler bei amotIQ mit ASP.NET Core, Camunda und xUnit.',
+      'Als Freelancer entwickle ich Backend- und Desktop-Software mit C# und .NET, remote für Teams in ganz Deutschland und vor Ort im Raum Hamburg. C# schreibe ich seit 2018: in der Ausbildung bei PAV Card für Web-, Backend- und WPF-Anwendungen, von 11/2023 bis 06/2024 als Backend-Entwickler bei amotIQ mit ASP.NET Core, Camunda und xUnit.',
       'I build backend and desktop software with C# and .NET as a freelancer, remotely for teams across Germany and on site in the Hamburg area. I have written C# since 2018: during my apprenticeship at PAV Card on web, backend and WPF applications, and from 11/2023 to 06/2024 as a backend developer at amotIQ with ASP.NET Core, Camunda and xUnit.',
     ),
     tech: ['C#', '.NET', 'ASP.NET Core', 'WPF', 'WinForms'],
@@ -105,7 +105,7 @@ export const focusAreas = z.array(focusSchema).parse([
       'Freelance developer for frontends with TypeScript, Vue.js, React and Astro: web applications and components, remote or on site in the Hamburg area.',
     ),
     lead: l(
-      'Ich entwickle als Freelancer Frontends und Webanwendungen mit TypeScript, Vue.js und React, remote oder vor Ort im Raum Hamburg. Von 07/2021 bis 11/2023 habe ich bei Maverick Media Consulting datenintensive Verwaltungssoftware mit Vue.js und TypeScript gebaut; seit Ende 2024 setze ich als Selbstständiger Weblösungen mit React und Astro um.',
+      'Als Freelancer entwickle ich Frontends und Webanwendungen mit TypeScript, Vue.js und React, remote oder vor Ort im Raum Hamburg. Von 07/2021 bis 11/2023 habe ich bei Maverick Media Consulting datenintensive Verwaltungssoftware mit Vue.js und TypeScript gebaut; seit Ende 2024 setze ich als Selbstständiger Weblösungen mit React und Astro um.',
       'I build frontends and web applications with TypeScript, Vue.js and React as a freelancer, remotely or on site in the Hamburg area. From 07/2021 to 11/2023 I built data-intensive administration software with Vue.js and TypeScript at Maverick Media Consulting; since late 2024 I have delivered web solutions with React and Astro as a self-employed developer.',
     ),
     tech: ['TypeScript', 'Vue.js', 'React', 'Angular', 'Astro'],
@@ -147,7 +147,7 @@ export const focusAreas = z.array(focusSchema).parse([
       'Freelance IT project management with a developer background: clarify requirements, plan projects and see them through, remote or in the Hamburg area.',
     ),
     lead: l(
-      'Ich übernehme als Freelancer IT-Projektmanagement und die Schnittstelle zwischen Fachbereich und Entwicklung, remote oder vor Ort im Raum Hamburg. Seit Ende 2024 plane ich als Selbstständiger Projekte eigenständig, kläre Anforderungen, entwerfe die technische Lösung und begleite sie bis zur Abstimmung mit dem Kunden. Als Entwickler kenne ich die Umsetzung von innen.',
+      'Als Freelancer übernehme ich IT-Projektmanagement und die Schnittstelle zwischen Fachbereich und Entwicklung, remote oder vor Ort im Raum Hamburg. Seit Ende 2024 plane ich als Selbstständiger Projekte eigenständig, kläre Anforderungen, entwerfe die technische Lösung und begleite sie bis zur Abstimmung mit dem Kunden. Als Entwickler kenne ich die Umsetzung von innen.',
       'I take on IT project management and the interface between business and development as a freelancer, remotely or on site in the Hamburg area. Since late 2024 I have planned projects independently as a self-employed developer, clarified requirements, designed the technical solution and seen it through with the client. As a developer I know the implementation from the inside.',
     ),
     tech: ['Projektmanagement', 'IT-Konzeption', 'BPMN'],
