@@ -26,7 +26,7 @@ const { lang } = Astro.props;
         )}
       </p>
       <span class="contact-arrow" aria-hidden="true">
-        ↗
+        <span aria-hidden="true">↗</span>
       </span>
       <span class="card-link">{copy('view-request-availability', lang)}</span>
     </a>
@@ -46,7 +46,7 @@ const { lang } = Astro.props;
         )}
       </p>
       <span class="contact-arrow" aria-hidden="true">
-        ↗
+        <span aria-hidden="true">↗</span>
       </span>
       <span class="card-link">Tracht Digital Solutions</span>
     </a>
@@ -63,7 +63,7 @@ const { lang } = Astro.props;
     </div>
     <div>
       <a href={`mailto:${profile.email}`} data-track="freelance-mail">
-        {profile.email} ↗
+        {profile.email}<span aria-hidden="true"> ↗</span>
       </a>
       <a
         href={`/julian-tracht-projektprofil-${lang}.pdf`}
@@ -73,15 +73,15 @@ const { lang } = Astro.props;
         {copy('view-project-profile-pdf', lang)} ↓
       </a>
       <a href="tel:+4941518788264">
-        {copy('view-phone', lang)}: {profile.phone} ↗
+        {copy('view-phone', lang)}: {profile.phone}<span aria-hidden="true"> ↗</span>
       </a>
       <a href="tel:+491788224022">
-        {copy('view-mobile', lang)}: {profile.mobile} ↗
+        {copy('view-mobile', lang)}: {profile.mobile}<span aria-hidden="true"> ↗</span>
       </a>
       <div class="social-links">
-        <a href={profile.linkedin}>LinkedIn ↗</a>
-        <a href={profile.github}>GitHub ↗</a>
-        <a href={profile.freelancermap}>Freelancermap ↗</a>
+        <a href={profile.linkedin}>LinkedIn<span aria-hidden="true"> ↗</span></a>
+        <a href={profile.github}>GitHub<span aria-hidden="true"> ↗</span></a>
+        <a href={profile.freelancermap}>Freelancermap<span aria-hidden="true"> ↗</span></a>
       </div>
     </div>
   </section>

@@ -40,7 +40,7 @@ const entry = career.find((c) => c.id === detail);
                   class="text-link"
                   href={`${pathFor('projects', lang)}${p.id}/`}
                 >
-                  {p.title[lang]} ↗
+                  {p.title[lang]}<span aria-hidden="true"> ↗</span>
                 </a>
               ))}
           </section>

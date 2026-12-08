@@ -96,7 +96,7 @@ const date = (value: string) =>
                 data-dialog-target={`cert-${c.id}`}
                 hidden
               >
-                {copy('view-enlarge-preview', lang)} ↗
+                {copy('view-enlarge-preview', lang)}<span aria-hidden="true"> ↗</span>
               </button>
             </details>
           </div>
@@ -112,7 +112,7 @@ const date = (value: string) =>
             <h2 id={`title-${c.id}`}>{c.title}</h2>
             <img
               src={c.image}
-              alt={copy('view-certificate-preview', lang)}
+              alt={`${copy('view-certificate-preview', lang)}: ${c.title}`}
               width="1100"
               height="711"
               loading="lazy"

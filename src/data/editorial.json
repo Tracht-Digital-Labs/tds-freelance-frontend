@@ -435,9 +435,9 @@
     "de": "Switch to English",
     "en": "Auf Deutsch wechseln"
   },
-  "shell-change-colour-theme": {
-    "de": "Farbschema wechseln",
-    "en": "Change colour theme"
+  "shell-dark-colour-theme": {
+    "de": "Dunkles Farbschema",
+    "en": "Dark colour theme"
   },
   "shell-navigation": {
     "de": "Navigation",

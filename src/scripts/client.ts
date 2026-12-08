@@ -154,8 +154,9 @@ function initialize() {
             link.hidden = !!scope.querySelector<HTMLElement>(link.hash)?.hidden;
           });
         const result = scope.querySelector<HTMLElement>('[data-filter-count]');
-        if (result)
-          result.textContent = `${count} / ${items.length} ${scope.dataset.countLabel ?? 'entries'}`;
+        // Written only when it changes, so an unchanged count is not re-announced.
+        const text = `${count} / ${items.length} ${scope.dataset.countLabel ?? 'entries'}`;
+        if (result && result.textContent !== text) result.textContent = text;
         const empty = scope.querySelector<HTMLElement>('[data-no-results]');
         if (empty) empty.hidden = count !== 0;
       };
@@ -178,7 +179,12 @@ function initialize() {
           selects.forEach((s) => (s.value = 'all'));
           update();
         };
+      // The first count fills the line silently: the line is a live region,
+      // and a count nobody asked for must not be read out on every page.
+      const region = scope.querySelector<HTMLElement>('[data-filter-count]');
+      region?.setAttribute('aria-live', 'off');
       update();
+      requestAnimationFrame(() => region?.setAttribute('aria-live', 'polite'));
     });
   document
     .querySelectorAll<HTMLButtonElement>('[data-dialog-target]')

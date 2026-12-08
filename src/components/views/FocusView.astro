@@ -98,7 +98,7 @@ const tones = ['navy', 'soft', 'rose'] as const;
         <h2>{copy('view-request-project', lang)}</h2>
         <p>{copy('view-request-project-text', lang)}</p>
         <span class="contact-arrow" aria-hidden="true">
-          ↗
+          <span aria-hidden="true">↗</span>
         </span>
         <span class="card-link">{copy('view-request-availability', lang)}</span>
       </a>
@@ -134,7 +134,7 @@ const tones = ['navy', 'soft', 'rose'] as const;
           </span>
           <h2>{a.name[lang]}</h2>
           <p>{a.seoDescription[lang]}</p>
-          <span class="card-link">{a.name[lang]} ↗</span>
+          <span class="card-link">{a.name[lang]}<span aria-hidden="true"> ↗</span></span>
         </a>
       ))}
     </section>
@@ -145,7 +145,7 @@ const tones = ['navy', 'soft', 'rose'] as const;
         href={contactUrl(lang, 'project')}
         data-track="freelance-request-focus-overview"
       >
-        {copy('view-request-project', lang)} ↗
+        {copy('view-request-project', lang)}<span aria-hidden="true"> ↗</span>
       </a>
     </section>
   </>

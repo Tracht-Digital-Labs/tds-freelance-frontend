@@ -61,10 +61,10 @@ const project = projects.find((p) => p.id === detail);
             <span>{techLabel(t, lang)}</span>
           ))}
         </div>
-        {project.github && <a href={project.github}>GitHub ↗</a>}
+        {project.github && <a href={project.github}>GitHub<span aria-hidden="true"> ↗</span></a>}
         {project.website && (
           <a href={project.website}>
-            {copy('view-project-website', lang)} ↗
+            {copy('view-project-website', lang)}<span aria-hidden="true"> ↗</span>
           </a>
         )}
       </aside>
@@ -229,7 +229,7 @@ const project = projects.find((p) => p.id === detail);
                           </span>
                           <span class="eyebrow">{p.stage[lang]}</span>
                           <h3 transition:name={`project-${p.id}`}>
-                            {p.title[lang]} ↗
+                            {p.title[lang]}<span aria-hidden="true"> ↗</span>
                           </h3>
                           <span class="project-category">
                             {p.category[lang]}
@@ -272,7 +272,7 @@ const project = projects.find((p) => p.id === detail);
           )}
         </p>
         <a class="button primary btn-primary" href={contactUrl(lang)}>
-          {copy('view-discuss-a-project', lang)} ↗
+          {copy('view-discuss-a-project', lang)}<span aria-hidden="true"> ↗</span>
         </a>
       </div>
     </section>
