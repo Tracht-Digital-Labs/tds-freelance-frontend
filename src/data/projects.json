@@ -723,62 +723,6 @@
     "imageHeight": 540
   },
   {
-    "id": "mkb-beratung",
-    "approved": true,
-    "kind": "study",
-    "title": {
-      "de": "MKB · Psychosoziale Beratung",
-      "en": "MKB · Psychosocial counselling"
-    },
-    "summary": {
-      "de": "Ruhige Gestaltung für eine Beratungspraxis mit Ablauf, Qualifikationen und häufigen Fragen.",
-      "en": "A calm design for a counselling practice, presenting its process, qualifications and common questions."
-    },
-    "category": {
-      "de": "UI/UX & Design",
-      "en": "UI/UX & design"
-    },
-    "stage": {
-      "de": "Designstudie",
-      "en": "Design study"
-    },
-    "role": {
-      "de": "Eigene Gestaltung & Oberflächenkonzeption",
-      "en": "Own design & interface concept"
-    },
-    "tech": [
-      "UI/UX",
-      "Webdesign",
-      "Informationsarchitektur"
-    ],
-    "sections": [
-      {
-        "title": {
-          "de": "Gestaltungsaufgabe",
-          "en": "Design brief"
-        },
-        "text": {
-          "de": "Ruhige Gestaltung für eine Beratungspraxis mit Ablauf, Qualifikationen und häufigen Fragen.",
-          "en": "A calm design for a counselling practice, presenting its process, qualifications and common questions."
-        }
-      },
-      {
-        "title": {
-          "de": "Einordnung",
-          "en": "Context"
-        },
-        "text": {
-          "de": "Diese Arbeit ist eine Designstudie. Die Abbildung zeigt meinen Entwurf und ist kein Beleg für einen Kundenauftrag oder eine veröffentlichte Software.",
-          "en": "This work is a design study. The image shows my design, not evidence of a client commission or released software."
-        }
-      }
-    ],
-    "image": "/images/projects/mkb-beratung-2611.webp",
-    "careerId": "tracht-digital-solutions",
-    "imageWidth": 724,
-    "imageHeight": 2172
-  },
-  {
     "id": "prisma-coat",
     "approved": true,
     "kind": "study",
