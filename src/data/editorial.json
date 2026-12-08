@@ -32,7 +32,7 @@
     "en": "Software developer based in Schwarzenbek"
   },
   "view-i-connect-technical-implementation-with-the-bigger-picture-building-software-that-sta": {
-    "de": "Ich entwickle Web- und Business-Software mit C#/.NET, TypeScript und Vue oder React und begleite Projekte von der Anforderung bis zum Betrieb.",
+    "de": "Web- und Business-Software mit C#/.NET, TypeScript und Vue oder React, entwickelt und begleitet von der Anforderung bis zum Betrieb.",
     "en": "I build web and business software with C#/.NET, TypeScript and Vue or React, and follow projects from requirements through to operation."
   },
   "view-explore-projects": {
@@ -148,7 +148,7 @@
     "en": "Digitalisation can be better."
   },
   "view-everyday-life-is-full-of-digital-systems-that-are-unnecessarily-complicated-unstable": {
-    "de": "Im Alltag begegnen mir immer wieder digitale Systeme, die unnötig kompliziert, instabil oder umständlich sind. Ich möchte dazu beitragen, dass daraus verständliche und verlässliche Lösungen werden. Dazu gehören klare Anforderungen, eine passende Architektur, gute Bedienbarkeit und nachvollziehbare Tests.",
+    "de": "Im Alltag begegnen mir immer wieder digitale Systeme, die unnötig kompliziert, instabil oder umständlich sind. Daraus verständliche und verlässliche Lösungen zu machen, ist mein Anspruch. Dazu gehören klare Anforderungen, eine passende Architektur, gute Bedienbarkeit und nachvollziehbare Tests.",
     "en": "Everyday life is full of digital systems that are unnecessarily complicated, unstable or cumbersome. I want to help turn them into understandable, reliable solutions. That takes clear requirements, suitable architecture, thoughtful usability and meaningful tests."
   },
   "view-quality": {
@@ -268,7 +268,7 @@
     "en": "How I work on projects"
   },
   "view-i-guide-custom-software-and-web-projects-from-requirements-and-design-through-technic": {
-    "de": "Ich begleite individuelle Software- und Webprojekte von der Anforderung über die Konzeption bis zur technischen Umsetzung. Dazu kommen Geschäftsprozesse, Schnittstellen und die Weiterentwicklung bestehender Systeme.",
+    "de": "Individuelle Software- und Webprojekte begleite ich von der Anforderung über die Konzeption bis zur technischen Umsetzung. Dazu kommen Geschäftsprozesse, Schnittstellen und die Weiterentwicklung bestehender Systeme.",
     "en": "I guide custom software and web projects from requirements and design through technical implementation. That also means understanding business processes, integrating APIs and improving existing systems."
   },
   "view-i-discuss-specific-references-in-person-respecting-confidentiality-and-usage-rights": {
@@ -352,7 +352,7 @@
     "en": "AI in software development: my approach"
   },
   "view-i-m-open-to-ai-and-interested-in-exploring-its-possibilities-my-standard-remains-the": {
-    "de": "Ich bin offen für KI und beschäftige mich intensiv mit ihren Möglichkeiten. Gleichzeitig bleibt mein Maßstab derselbe: Code muss zur Aufgabe passen, verstanden werden und überprüfbar sein.",
+    "de": "KI gegenüber bin ich offen und beschäftige mich intensiv mit ihren Möglichkeiten. Gleichzeitig bleibt mein Maßstab derselbe: Code muss zur Aufgabe passen, verstanden werden und überprüfbar sein.",
     "en": "I’m open to AI and interested in exploring its possibilities. My standard remains the same: code must fit the task, be understood and be open to validation."
   },
   "view-a-tool-for-better-work": {
@@ -376,7 +376,7 @@
     "en": "Validation means understanding"
   },
   "view-i-consider-requirements-code-review-meaningful-tests-and-integration-and-security-che": {
-    "de": "Ich halte fachliche Anforderungen, Code-Review, sinnvolle Tests und die Prüfung von Integration und Sicherheit für unverzichtbar. Tests müssen das erwartete Verhalten prüfen, nicht bloß den generierten Code bestätigen. Kritische Pfade verdienen besondere Aufmerksamkeit.",
+    "de": "Fachliche Anforderungen, Code-Review, sinnvolle Tests und die Prüfung von Integration und Sicherheit halte ich für unverzichtbar. Tests müssen das erwartete Verhalten prüfen, nicht bloß den generierten Code bestätigen. Kritische Pfade verdienen besondere Aufmerksamkeit.",
     "en": "I consider requirements, code review, meaningful tests, and integration and security checks essential. Tests should check the expected behaviour rather than simply confirm what the generated code does. Critical paths deserve particular attention."
   },
   "view-human-oversight-remains-essential": {
@@ -532,7 +532,7 @@
     "en": "Ask about availability"
   },
   "view-request-project-text": {
-    "de": "Aufgabe, Start, Dauer und Einsatzort eintragen. Ich antworte mit meiner Verfügbarkeit.",
+    "de": "Aufgabe, Start, Dauer und Einsatzort eintragen. Die Antwort enthält meine Verfügbarkeit.",
     "en": "Enter the task, start, duration and location. I reply with my availability."
   },
   "view-project-profile-pdf": {

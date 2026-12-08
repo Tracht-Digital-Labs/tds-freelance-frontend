@@ -35,7 +35,7 @@
           "en": "Project"
         },
         "text": {
-          "de": "Ich habe toner-tintenoffice.de gebaut. Der Shop präsentiert Druckerzubehör und Bürobedarf mit Produktsuche, Kategorien, Produktseiten und Warenkorb.",
+          "de": "Den Onlineshop toner-tintenoffice.de habe ich gebaut. Der Shop präsentiert Druckerzubehör und Bürobedarf mit Produktsuche, Kategorien, Produktseiten und Warenkorb.",
           "en": "I built toner-tintenoffice.de. The shop presents printer consumables and office supplies with product search, categories, product pages and a shopping cart."
         }
       },
@@ -102,7 +102,7 @@
           "en": "My contribution"
         },
         "text": {
-          "de": "Ich habe die Seite übernommen, aktualisiert, das Design überarbeitet, Fehler behoben und die mobile Darstellung sowie Grundlagen für die Auffindbarkeit verbessert. Seither betreue ich die Wartung und die E-Mail-Postfächer.",
+          "de": "Die Seite habe ich übernommen, aktualisiert, das Design überarbeitet, Fehler behoben und die mobile Darstellung sowie Grundlagen für die Auffindbarkeit verbessert. Seither betreue ich die Wartung und die E-Mail-Postfächer.",
           "en": "I took over and updated the site, reworked the design, fixed faults and improved its mobile layout and groundwork for being found. I have since maintained the website and email accounts."
         }
       }
@@ -162,7 +162,7 @@
           "en": "My contribution"
         },
         "text": {
-          "de": "Ich habe die Website auf TYPO3 14 LTS neu gebaut: ein eigenes Sitepackage mit Seitenvorlagen, Inhaltselementen und Scroll-Szenen sowie eine Funktions-Extension mit Anfrageformular und eigenem Backend-Modul. Automatische Tests mit PHPUnit, Playwright und axe prüfen Logik, Darstellung und Barrierefreiheit.",
+          "de": "Die Website habe ich auf TYPO3 14 LTS neu gebaut: ein eigenes Sitepackage mit Seitenvorlagen, Inhaltselementen und Scroll-Szenen sowie eine Funktions-Extension mit Anfrageformular und eigenem Backend-Modul. Automatische Tests mit PHPUnit, Playwright und axe prüfen Logik, Darstellung und Barrierefreiheit.",
           "en": "I rebuilt the website on TYPO3 14 LTS: its own site package with page templates, content elements and scroll scenes, plus a feature extension with an enquiry form and its own backend module. Automated tests with PHPUnit, Playwright and axe check logic, layout and accessibility."
         }
       }
@@ -825,7 +825,7 @@
           "en": "Personal use"
         },
         "text": {
-          "de": "„Kontakt speichern“ lädt eine vCard mit Telefon, Mobil, E-Mail, Profilen und Foto. Der QR-Code entsteht beim Build und führt auf die Seite. Ich nutze die Karte selbst und zeige sie als Arbeitsprobe.",
+          "de": "„Kontakt speichern“ lädt eine vCard mit Telefon, Mobil, E-Mail, Profilen und Foto. Der QR-Code entsteht beim Build und führt auf die Seite. Die Karte nutze ich selbst und zeige sie als Arbeitsprobe.",
           "en": "“Save contact” loads a vCard with phone, mobile, email, profiles and photo. The QR code is generated at build time and leads to the page. I use the card myself and show it as a work sample."
         }
       }
@@ -1598,7 +1598,7 @@
           "en": "Implementation"
         },
         "text": {
-          "de": "Ich habe die Gestaltung direkt mit dem Kunden abgestimmt, das Frontend mit Astro neu entwickelt und Storyblok als Redaktionssystem eingerichtet. Nach rund einem Monat war das Projekt fertig und übergeben; Hosting und Betrieb liegen beim Kunden.",
+          "de": "Die Gestaltung habe ich direkt mit dem Kunden abgestimmt, das Frontend mit Astro neu entwickelt und Storyblok als Redaktionssystem eingerichtet. Nach rund einem Monat war das Projekt fertig und übergeben; Hosting und Betrieb liegen beim Kunden.",
           "en": "I aligned the design directly with the client, built the frontend from scratch with Astro and set up Storyblok as the editing system. After about a month the project was finished and handed over; hosting and operation stay with the client."
         }
       }
@@ -1749,7 +1749,7 @@
           "en": "Implementation"
         },
         "text": {
-          "de": "Ich setze Anforderungen eigenständig um, überwiegend in JavaScript, teils in TypeScript. Neue Oberflächen füge ich so ein, dass sie zum vorhandenen Corporate Design und den Mustern der Anwendung passen.",
+          "de": "Anforderungen setze ich eigenständig um, überwiegend in JavaScript, teils in TypeScript. Neue Oberflächen füge ich so ein, dass sie zum vorhandenen Corporate Design und den Mustern der Anwendung passen.",
           "en": "I implement requirements independently, mostly in JavaScript and partly in TypeScript. New interfaces fit the existing corporate design and the patterns of the application."
         }
       }
@@ -1794,7 +1794,7 @@
           "en": "Implementation"
         },
         "text": {
-          "de": "HTTP-500- und 404-Fehler, kaputte Plugins nach Updates oder gestörte Schnittstellen: Ich analysiere die Ursache, behebe PHP-, JavaScript- und API-Fehler und arbeite dafür bei Bedarf direkt auf dem Server, mit SSH, SFTP, cPanel, Plesk oder phpMyAdmin. Mit Providern stimme ich mich direkt ab.",
+          "de": "HTTP-500- und 404-Fehler, kaputte Plugins nach Updates oder gestörte Schnittstellen: Die Ursache analysiere ich, behebe PHP-, JavaScript- und API-Fehler und arbeite dafür bei Bedarf direkt auf dem Server, mit SSH, SFTP, cPanel, Plesk oder phpMyAdmin. Mit Providern stimme ich mich direkt ab.",
           "en": "HTTP 500 and 404 errors, plugins broken by updates or failing APIs: I find the cause, fix PHP, JavaScript and API errors and work directly on the server where needed, using SSH, SFTP, cPanel, Plesk or phpMyAdmin. I coordinate directly with hosting providers."
         }
       },
@@ -1902,7 +1902,7 @@
           "en": "Implementation"
         },
         "text": {
-          "de": "Ich recherchiere, entwerfe Konzepte und bewerte Architekturen, etwa im Node.js-Umfeld mit NestJS, Next.js, Nuxt oder Astro. Dabei geht es um Wartbarkeit, Risiken und organisatorische Voraussetzungen. Einzelne Teile setze ich prototypisch selbst um; nicht jede Beratung führt zu einem fertigen System.",
+          "de": "Zu meinen Aufgaben gehören Recherche, Konzepte und die Bewertung von Architekturen, etwa im Node.js-Umfeld mit NestJS, Next.js, Nuxt oder Astro. Dabei geht es um Wartbarkeit, Risiken und organisatorische Voraussetzungen. Einzelne Teile setze ich prototypisch selbst um; nicht jede Beratung führt zu einem fertigen System.",
           "en": "I research, draft concepts and assess architectures, for example in the Node.js ecosystem with NestJS, Next.js, Nuxt or Astro, weighing maintainability, risks and organisational requirements. I build some parts as prototypes myself; not every consultation leads to a finished system."
         }
       }
@@ -2014,7 +2014,7 @@
           "en": "My contribution"
         },
         "text": {
-          "de": "Ich habe technische Lösungen konzipiert, Tickets angelegt und neue REST-Endpunkte, Datenbanktabellen und Geschäftslogik in der Microservice-Struktur umgesetzt. In Camunda kamen External Tasks, Freigabe- und Rollenabläufe sowie Eskalationen dazu.",
+          "de": "Technische Lösungen habe ich konzipiert, Tickets angelegt und neue REST-Endpunkte, Datenbanktabellen und Geschäftslogik in der Microservice-Struktur umgesetzt. In Camunda kamen External Tasks, Freigabe- und Rollenabläufe sowie Eskalationen dazu.",
           "en": "I designed technical solutions, created tickets and built new REST endpoints, database tables and business logic within the microservice structure. In Camunda I added external tasks, approval and role flows and escalations."
         }
       },
@@ -2069,7 +2069,7 @@
           "en": "My contribution"
         },
         "text": {
-          "de": "Ich habe die Bibliothek um viele interaktive Komponenten erweitert, etwa Stepper-Varianten, einen Rich-Text-Editor, eine Dokumentenansicht, Formularvalidierung und Animationen, responsiv und über Slots anpassbar.",
+          "de": "Die Bibliothek habe ich um viele interaktive Komponenten erweitert, etwa Stepper-Varianten, einen Rich-Text-Editor, eine Dokumentenansicht, Formularvalidierung und Animationen, responsiv und über Slots anpassbar.",
           "en": "I extended the library with many interactive components, such as stepper variants, a rich-text editor, a document viewer, form validation and animations, all responsive and customisable through slots."
         }
       },
@@ -2127,7 +2127,7 @@
           "en": "My contribution"
         },
         "text": {
-          "de": "Viele Frontend-Module habe ich eigenständig entwickelt und fehlende Entwürfe als Figma-Prototypen ergänzt. Ich habe die Anbindung an Backend-Dienste koordiniert, den Kunden zu Abläufen und UX beraten und war einer seiner wichtigsten technischen Ansprechpartner.",
+          "de": "Viele Frontend-Module habe ich eigenständig entwickelt und fehlende Entwürfe als Figma-Prototypen ergänzt. Außerdem habe ich die Anbindung an Backend-Dienste koordiniert, den Kunden zu Abläufen und UX beraten und war einer seiner wichtigsten technischen Ansprechpartner.",
           "en": "I built many frontend modules independently and filled gaps in the designs with Figma prototypes. I coordinated the integration with backend services, advised the client on workflows and UX and was one of their main technical contacts."
         }
       },
