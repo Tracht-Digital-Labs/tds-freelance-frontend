@@ -154,7 +154,7 @@ test('filters, details and certificate dialog work in both languages', async ({
     await expect(page.locator('[data-filter-item]:visible')).toHaveCount(1);
     await page.locator('.reset-filter').click();
     await page.locator('select[data-kind]').selectOption('study');
-    await expect(page.locator('[data-filter-item]:visible')).toHaveCount(6);
+    await expect(page.locator('[data-filter-item]:visible')).toHaveCount(5);
     await page.locator('select[data-kind]').selectOption('development');
     await expect(page.locator('[data-filter-item]:visible')).toHaveCount(2);
     await expect(page.locator('.project-group:visible')).toHaveCount(1);
