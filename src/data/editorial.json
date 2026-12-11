@@ -570,5 +570,21 @@
   "view-download": {
     "de": "Herunterladen",
     "en": "Download"
+  },
+  "view-for-businesses-label": {
+    "de": "Für Betriebe",
+    "en": "For businesses"
+  },
+  "view-websites-and-digitalisation-for-your-business": {
+    "de": "Websites und Digitalisierung für Ihren Betrieb",
+    "en": "Websites and digitalization for your business"
+  },
+  "view-under-the-name-tracht-digital-solutions": {
+    "de": "Unter dem Namen Tracht Digital Solutions entwickle ich Websites und Onlineshops für kleine und mittlere Betriebe, betreue sie nach dem Start und digitalisiere Abläufe.",
+    "en": "Under the name Tracht Digital Solutions I build websites and online shops for small and mid-sized businesses, look after them once they are live and digitalize workflows."
+  },
+  "view-see-services": {
+    "de": "Leistungen ansehen",
+    "en": "View services"
   }
 }
