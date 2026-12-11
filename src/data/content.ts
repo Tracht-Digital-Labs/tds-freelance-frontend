@@ -27,6 +27,14 @@ export const profile = {
     'Fullstack-Entwickler & Projektmanagement',
     'Full-Stack Developer & Project Management',
   ),
+  /**
+   * The title tracht-digital.de shows (its `founder.jobTitles`). Both sites
+   * publish one Person node, so its `jobTitle` lists both, this site's first.
+   */
+  serviceRole: l(
+    'Webentwickler & Digitalisierungsberater',
+    'Web developer & digitalisation consultant',
+  ),
 };
 export const views = [
   {
