@@ -60,7 +60,7 @@ const schema = {
       '@type': 'Person',
       '@id': `${Astro.site}#julian`,
       name: profile.name,
-      jobTitle: profile.role[lang],
+      jobTitle: [profile.role[lang], profile.serviceRole[lang]],
       url: Astro.site?.href,
       image: new URL('/images/julian-840.webp', Astro.site).href,
       sameAs: [profile.github, profile.linkedin, profile.freelancermap],
