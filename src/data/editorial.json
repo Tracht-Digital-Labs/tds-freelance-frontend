@@ -475,6 +475,10 @@
     "de": "Datenschutz",
     "en": "Privacy"
   },
+  "shell-accessibility": {
+    "de": "Barrierefreiheit",
+    "en": "Accessibility"
+  },
   "interaction-entries": {
     "de": "Einträge",
     "en": "entries"

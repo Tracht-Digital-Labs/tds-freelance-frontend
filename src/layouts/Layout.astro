@@ -7,6 +7,7 @@ import {
   themeBootstrapScript,
 } from '@tracht-digital-labs/tds-shared/astro';
 import { consentLinkMarkup } from '@tracht-digital-labs/tds-shared/dom';
+import { LEGAL_LINKS } from '@tracht-digital-labs/tds-shared/nav';
 import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import '@fontsource-variable/instrument-sans/index.css';
 import '@fontsource-variable/jetbrains-mono/index.css';
@@ -351,11 +352,14 @@ const schema = {
     <footer>
       <span>© {new Date().getUTCFullYear()} Julian Tracht</span>
       <div>
-        <a href="https://tracht-digital.de/legal/impressum">
+        <a href={LEGAL_LINKS.imprint}>
           {copy('shell-legal-notice', lang)}
         </a>
-        <a href="https://tracht-digital.de/legal/datenschutz">
+        <a href={LEGAL_LINKS.privacy}>
           {copy('shell-privacy', lang)}
+        </a>
+        <a href={LEGAL_LINKS.accessibility}>
+          {copy('shell-accessibility', lang)}
         </a>
         {/* Withdrawing consent is as easy as giving it (Art. 7 Abs. 3 DSGVO). */}
         <Fragment set:html={consentLinkMarkup({ lang })} />
@@ -378,6 +382,7 @@ const schema = {
         mountConsentLinks,
       } from '@tracht-digital-labs/tds-shared/dom';
       import { startAnalytics } from '@tracht-digital-labs/tds-shared/analytics';
+      import { LEGAL_LINKS } from '@tracht-digital-labs/tds-shared/nav';
 
       const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'de';
       const host = document.querySelector<HTMLElement>('[data-consent-host]');
@@ -388,8 +393,8 @@ const schema = {
           // 'functional' (Komfort): the splash remembers for 30 days that it
           // was shown (tds-shared splashScript, 2026-12-07).
           categories: ['functional', 'analytics'],
-          privacyUrl: 'https://tracht-digital.de/legal/datenschutz',
-          imprintUrl: 'https://tracht-digital.de/legal/impressum',
+          privacyUrl: LEGAL_LINKS.privacy,
+          imprintUrl: LEGAL_LINKS.imprint,
         });
       }
       // The footer is swapped on every ClientRouter navigation: wire its
