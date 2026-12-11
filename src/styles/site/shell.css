@@ -227,9 +227,12 @@ footer {
   color: var(--jt-on-navy-soft);
   font-size: 0.82rem;
 }
+/* Wraps: four entries (Impressum, Datenschutz, Barrierefreiheit,
+   Cookie-Einstellungen) are wider than a 360px phone. */
 footer > div {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 0 20px;
 }
 footer a {
   display: inline-block;
