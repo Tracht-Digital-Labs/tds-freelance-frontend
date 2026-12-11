@@ -167,6 +167,22 @@
     "de": "Technische Entscheidungen und ihre Konsequenzen gehören auf den Tisch. Klare Kommunikation schafft eine gemeinsame Grundlage.",
     "en": "Technical decisions and their implications need to be visible. Clear communication creates common ground."
   },
+  "view-what-i-bring": {
+    "de": "Was ich mitbringe",
+    "en": "What I bring"
+  },
+  "view-my-strengths": {
+    "de": "Meine Stärken",
+    "en": "My strengths"
+  },
+  "view-open-to-modern-technology-and-interested-in-it": {
+    "de": "Moderner Technologie stehe ich aufgeschlossen gegenüber, und sie interessiert mich über das einzelne Projekt hinaus. Neue Frameworks und KI-Werkzeuge sehe ich mir früh an und probiere sie in eigenen Projekten aus.",
+    "en": "I am open to modern technology and interested in it beyond the project at hand. I look at new frameworks and AI tools early and try them out in my own projects."
+  },
+  "view-i-pick-things-up-very-quickly": {
+    "de": "Dazu kommt eine sehr schnelle Auffassungsgabe. In neue Fachgebiete und bestehende Codebasen arbeite ich mich zügig ein.",
+    "en": "I also pick things up very quickly and get up to speed fast in new domains and existing codebases."
+  },
   "view-fairness": {
     "de": "Fairness",
     "en": "Fairness"
