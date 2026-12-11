@@ -194,3 +194,20 @@
   color: var(--jt-bordeaux);
   translate: -1px -1px;
 }
+/* The bridge to tracht-digital.de: the same band on the navy surface. */
+.closing-line--services {
+  background: var(--color-surface-navy);
+  color: var(--jt-on-navy);
+}
+.closing-line--services p {
+  max-width: 40rem;
+  margin: 14px 0 0;
+  color: var(--jt-on-navy-soft);
+}
+.closing-line--services > a,
+.closing-line--services > a:hover {
+  color: var(--color-surface-navy);
+}
+.closing-line--services + .closing-line {
+  margin-top: 24px;
+}
