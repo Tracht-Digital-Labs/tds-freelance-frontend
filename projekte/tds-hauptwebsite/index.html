@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="de" data-surface="marketing"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tracht Digital Solutions · Projekte · Julian Tracht</title><meta name="description" content="Meine Unternehmenswebsite: Leistungen, Projekte und Kontakt auf Deutsch und Englisch, gebaut mit Astro."><link rel="canonical" href="https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/"><link rel="alternate" hreflang="de" href="https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/"><link rel="alternate" hreflang="en" href="https://freelance.tracht-digital.de/en/projects/tds-hauptwebsite/"><link rel="alternate" hreflang="x-default" href="https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/"><meta property="og:type" content="website"><meta property="og:title" content="Tracht Digital Solutions · Projekte · Julian Tracht"><meta property="og:description" content="Meine Unternehmenswebsite: Leistungen, Projekte und Kontakt auf Deutsch und Englisch, gebaut mit Astro."><meta property="og:url" content="https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/"><meta property="og:locale" content="de_DE"><meta property="og:image" content="https://freelance.tracht-digital.de/images/og-de.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Julian Tracht: Fullstack-Entwickler &amp; Projektmanagement"><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="/_astro/bricolage-grotesque-latin-opsz-normal.Cre6nC2_.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" type="image/png" href="/favicon-tds-2026.png" sizes="64x64"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="color-scheme" content="light dark"><script>(function () {
+  /* The cross-site preference cookie (tds-shared/prefs), parsed once and
+     published as window.__tdsPrefs for the other pre-paint scripts of a site
+     (reader zoom, sidebar state) — so none of them re-implements the parse. */
+  var prefs = {};
+  try {
+    var m = document.cookie.match(/(?:^|;\s*)tds_prefs=([^;]*)/);
+    if (m) prefs = JSON.parse(decodeURIComponent(m[1])) || {};
+  } catch (e) { prefs = {}; }
+  window.__tdsPrefs = prefs;
+  function apply(root) {
+    try {
+      var saved = localStorage.getItem("tds-theme");
+      if (saved === "light" || saved === "dark") {
+        root.setAttribute("data-theme", saved);
+        return;
+      }
+    } catch (e) { /* storage disabled — fall through to the cookie / OS */ }
+    if (prefs.theme === "light" || prefs.theme === "dark") {
+      root.setAttribute("data-theme", prefs.theme);
+      return;
+    }
+    var dark = window.matchMedia &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme", dark ? "dark" : "light");
+  }
+  apply(document.documentElement);
+  document.addEventListener("astro:before-swap", function (event) {
+    apply(event.newDocument.documentElement);
+  });
+})();</script><script>(function () {
+  try {
+    var d = document, r = d.documentElement, w = window, KEY = "tds-splash";
+    var ss, ls = null;
+    try { ss = w.sessionStorage; } catch (e) { return; }
+    if (!ss) return;
+    try { ls = w.localStorage; } catch (e) { ls = null; }
+
+    var comfort = false;
+    if (ls) {
+      try {
+        var c = JSON.parse(ls.getItem("tds-consent") || "null");
+        comfort = !!(c && c.v === 2 && c.choices && c.choices.functional === true);
+      } catch (e) { comfort = false; }
+      if (!comfort) ls.removeItem(KEY);
+    }
+
+    var now = Date.now(), seen = !!ss.getItem(KEY);
+    if (comfort) {
+      var at = Number(ls.getItem(KEY));
+      if (at > 0 && now - at < 30 * 864e5) seen = true;
+      else ls.setItem(KEY, String(now));
+    }
+    ss.setItem(KEY, "1");
+    // A decision made on this page counts at once: granted, the splash this
+    // tab has shown is remembered; withdrawn, the remembered time goes.
+    if (ls) w.addEventListener("tds:consent-change", function (e) {
+      try {
+        var granted = !!(e.detail && e.detail.choices && e.detail.choices.functional === true);
+        if (granted) { if (!ls.getItem(KEY)) ls.setItem(KEY, String(Date.now())); }
+        else ls.removeItem(KEY);
+      } catch (err) { /* storage refused: nothing to remember */ }
+    });
+    if (seen) return;
+    if (r.hasAttribute("data-no-splash") || r.hasAttribute("data-a11y-motion")) return;
+    if (w.matchMedia && w.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var style = d.createElement("style");
+    style.textContent = "#tds-splash{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;color:#fff}#tds-splash.is-out{pointer-events:none}#tds-splash>s,#tds-splash>u{position:absolute;inset:0;clip-path:inset(0 0 0 0);transition:clip-path 620ms cubic-bezier(.7,0,.2,1)}#tds-splash>s{background:#a4153f}#tds-splash>u{background:var(--color-surface-navy,#050f68)}#tds-splash.is-out>u{clip-path:inset(0 0 100% 0);transition-delay:80ms}#tds-splash.is-out>s{clip-path:inset(0 0 100% 0);transition-delay:150ms}#tds-splash>span{position:relative;display:grid;justify-items:center;gap:.6em;padding-inline:1.5rem;text-align:center;font-size:clamp(1.5rem,1rem + 1.5vw,2.5rem);transition:transform 300ms cubic-bezier(.4,0,1,1),opacity 300ms linear}#tds-splash.is-out>span{transform:translateY(-.5em);opacity:0}#tds-splash b{font:700 1em/1.15 var(--font-display,\"Lato\",\"Helvetica Neue\",Arial,sans-serif);letter-spacing:-.015em}#tds-splash b>span{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}#tds-splash b>span>span{display:inline-block;animation:tds-splash-rise 700ms cubic-bezier(.16,1,.3,1) both}#tds-splash b>span:nth-of-type(2)>span{animation-delay:90ms}#tds-splash b>span:nth-of-type(3)>span{animation-delay:180ms}@keyframes tds-splash-rise{from{transform:translateY(110%)}to{transform:none}}#tds-splash>span>i{display:flex;gap:.33em;height:.22em}#tds-splash>span>i>i{border-radius:999px;transform-origin:left;animation:tds-splash-draw 520ms cubic-bezier(.16,1,.3,1) both}#tds-splash>span>i>i:nth-child(1){width:2.35em;background:#a4153f;animation-delay:480ms}#tds-splash>span>i>i:nth-child(2){width:1.1em;background:#ff7a9c;animation-delay:600ms}#tds-splash>span>i>i:nth-child(3){width:.68em;background:#e9b455;animation-delay:700ms}@keyframes tds-splash-draw{from{transform:scaleX(0)}to{transform:none}}html.tds-splash-lock{overflow:hidden}";
+    var layer = d.createElement("div");
+    layer.id = "tds-splash";
+    layer.setAttribute("aria-hidden", "true");
+    layer.appendChild(d.createElement("s"));
+    layer.appendChild(d.createElement("u"));
+    var mark = d.createElement("span");
+    var name = d.createElement("b");
+    ["Tracht", "Digital", "Solutions"].forEach(function (word, i) {
+      if (i) name.appendChild(d.createTextNode(" "));
+      var mask = d.createElement("span"), inner = d.createElement("span");
+      inner.textContent = word;
+      mask.appendChild(inner);
+      name.appendChild(mask);
+    });
+    var bar = d.createElement("i");
+    for (var k = 0; k < 3; k++) bar.appendChild(d.createElement("i"));
+    mark.appendChild(name);
+    mark.appendChild(bar);
+    layer.appendChild(mark);
+    (d.head || r).appendChild(style);
+    r.appendChild(layer);
+    r.classList.add("tds-splash-lock");
+
+    var done = false;
+    function leave() {
+      if (done) return;
+      done = true;
+      setTimeout(function () {
+        layer.classList.add("is-out");
+        r.classList.remove("tds-splash-lock");
+        setTimeout(function () {
+          if (layer.parentNode) layer.parentNode.removeChild(layer);
+          if (style.parentNode) style.parentNode.removeChild(style);
+        }, 800);
+      }, Math.max(0, 1400 - (Date.now() - now)));
+    }
+    setTimeout(leave, 2400);
+    function ready() {
+      var h = w.innerHeight, waits = [];
+      d.querySelectorAll("img").forEach(function (img) {
+        var b = img.getBoundingClientRect();
+        if (b.bottom > 0 && b.top < h && b.width > 0 && !img.complete) {
+          waits.push(new Promise(function (f) {
+            img.addEventListener("load", f, { once: true });
+            img.addEventListener("error", f, { once: true });
+          }));
+        }
+      });
+      if (d.fonts && d.fonts.ready) waits.push(d.fonts.ready);
+      Promise.all(waits).then(leave, leave);
+    }
+    if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", ready, { once: true });
+    else ready();
+  } catch (e) { /* a splash must never break a page */ }
+})();</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://freelance.tracht-digital.de/#julian","name":"Julian Tracht","jobTitle":["Fullstack-Entwickler & Projektmanagement","Webentwickler & Digitalisierungsberater"],"url":"https://freelance.tracht-digital.de/","image":"https://freelance.tracht-digital.de/images/julian-840.webp","sameAs":["https://github.com/jtracht","https://www.linkedin.com/in/julian-tracht/","https://www.freelancermap.de/profil/fullstack-entwickler-und-projektmanager"],"knowsAbout":["C#",".NET","ASP.NET Core","WPF","WinForms","TypeScript","Vue.js","React","Angular","Astro","Projektmanagement","IT-Konzeption","BPMN"],"hasOccupation":{"@type":"Occupation","name":"Freelance-Softwareentwickler","occupationLocation":{"@type":"Country","name":"DE"},"skills":"C#, .NET, ASP.NET Core, WPF, WinForms, TypeScript, Vue.js, React, Angular, Astro, Projektmanagement, IT-Konzeption, BPMN"},"worksFor":{"@type":"Organization","@id":"https://tracht-digital.de/#organization","name":"Tracht Digital Solutions","url":"https://tracht-digital.de"},"address":{"@type":"PostalAddress","addressLocality":"Schwarzenbek","addressCountry":"DE"}},{"@type":"WebSite","@id":"https://freelance.tracht-digital.de/#website","url":"https://freelance.tracht-digital.de/","name":"Julian Tracht","inLanguage":["de","en"]},{"@type":"WebPage","@id":"https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/","url":"https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/","name":"Tracht Digital Solutions · Projekte","description":"Meine Unternehmenswebsite: Leistungen, Projekte und Kontakt auf Deutsch und Englisch, gebaut mit Astro.","inLanguage":"de","mainEntity":{"@id":"https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/#project"}},{"@type":"SoftwareSourceCode","@id":"https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/#project","name":"Tracht Digital Solutions","description":"Meine Unternehmenswebsite: Leistungen, Projekte und Kontakt auf Deutsch und Englisch, gebaut mit Astro.","url":"https://tracht-digital.de","codeRepository":"https://github.com/Tracht-Digital-Labs/tds-landingpage-frontend","author":{"@id":"https://freelance.tracht-digital.de/#julian"},"inLanguage":"de","image":"https://freelance.tracht-digital.de/images/tds-hauptwebsite-2611e.webp"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://freelance.tracht-digital.de/"},{"@type":"ListItem","position":2,"name":"Projekte","item":"https://freelance.tracht-digital.de/projekte/"},{"@type":"ListItem","position":3,"name":"Tracht Digital Solutions · Projekte","item":"https://freelance.tracht-digital.de/projekte/tds-hauptwebsite/"}]}]}</script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CKq7OsbX.js"></script><link rel="stylesheet" href="/_astro/Layout.Cknrcl0T.css"><style>@font-face{font-family:Bricolage Grotesque Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/bricolage-grotesque-vietnamese-opsz-normal.D9N6E8K1.woff2)format("woff2-variations");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}@font-face{font-family:Bricolage Grotesque Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/bricolage-grotesque-latin-ext-opsz-normal.IcJDqblK.woff2)format("woff2-variations");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Bricolage Grotesque Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/bricolage-grotesque-latin-opsz-normal.Cre6nC2_.woff2)format("woff2-variations");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Instrument Sans Variable;font-style:normal;font-display:swap;font-weight:400 700;src:url(/_astro/instrument-sans-latin-ext-wght-normal.B5bTHO_g.woff2)format("woff2-variations");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Instrument Sans Variable;font-style:normal;font-display:swap;font-weight:400 700;src:url(/_astro/instrument-sans-latin-wght-normal.BbzFLZTg.woff2)format("woff2-variations");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style><style>[data-astro-transition-scope="astro-m3di6y5r-1"] { view-transition-name: project-tds-hauptwebsite; }@layer astro { ::view-transition-old(project-tds-hauptwebsite) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(project-tds-hauptwebsite) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(project-tds-hauptwebsite) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(project-tds-hauptwebsite) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-m3di6y5r-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-m3di6y5r-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-m3di6y5r-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-m3di6y5r-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-m3di6y5r-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-m3di6y5r-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-m3di6y5r-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-m3di6y5r-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-yztbsuuz-2"] { view-transition-name: header; }@layer astro { ::view-transition-old(header) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(header) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(header) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(header) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-yztbsuuz-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-yztbsuuz-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-yztbsuuz-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-yztbsuuz-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-yztbsuuz-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-yztbsuuz-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-yztbsuuz-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-yztbsuuz-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-jgduxsen-3"] { view-transition-name: navigation; }@layer astro { ::view-transition-old(navigation) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(navigation) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(navigation) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(navigation) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-jgduxsen-3"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-jgduxsen-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-jgduxsen-3"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-jgduxsen-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-jgduxsen-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-jgduxsen-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-jgduxsen-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-jgduxsen-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-m4cmtus4-4"] { view-transition-name: view; }@layer astro { ::view-transition-old(view) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(view) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(view) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(view) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-m4cmtus4-4"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-m4cmtus4-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-m4cmtus4-4"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-m4cmtus4-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-m4cmtus4-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-m4cmtus4-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-m4cmtus4-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-m4cmtus4-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head><body data-view="projects" data-lang="de"><a class="skip" href="#main">Zum Inhalt</a><header data-astro-transition-scope="astro-yztbsuuz-2" class="site-header"><a href="/" class="identity" aria-label="Julian Tracht: Startseite"><span class="monogram" aria-hidden="true">jt<span>.</span></span><span>Julian Tracht<small>Softwareentwickler · Freelancer</small></span></a><div class="header-actions"><a class="language" href="/en/projects/tds-hauptwebsite/" data-locale="en" lang="en" aria-label="Switch to English"><span class="lang-switch" data-current="de" aria-hidden="true"><span class="lang-thumb"></span><span class="lang-option" data-option="de">DE</span><span class="lang-option" data-option="en">EN</span></span></a><button class="theme-toggle" type="button" aria-label="Dunkles Farbschema" aria-pressed="false" hidden><span aria-hidden="true">◐</span></button><a class="contact-top" href="https://tracht-digital.de/?anfrage=Projektanfrage+%28Freelance%29%0AAufgabe%3A+%0AStart+und+Dauer%3A+%0ARemote+oder+vor+Ort+%28Ort%29%3A+%0ATechnik%3A+%0AUmfang+%28Tage+pro+Woche%29%3A+&amp;anlass=freelance#contact" data-track="freelance-request-header"><span class="contact-label">Projekt anfragen</span> <span aria-hidden="true">↗</span></a></div></header><div class="workspace"><aside data-astro-transition-scope="astro-jgduxsen-3" class="sidebar"><details class="mobile-menu"><summary>Navigation <span aria-hidden="true">＋</span></summary><nav aria-label="Mobile Hauptnavigation"><a href="/"><span class="nav-title">Start</span></a><a href="/ueber-mich/"><span class="nav-title">Über mich</span></a><a href="/karriere/"><span class="nav-title">Karriere</span></a><a href="/faehigkeiten/"><span class="nav-title">Fähigkeiten</span></a><a href="/projekte/" aria-current="page"><span class="nav-title">Projekte</span></a><a href="/schwerpunkte/"><span class="nav-title">Schwerpunkte</span></a><a href="/zertifikate/"><span class="nav-title">Zertifikate</span></a><a href="/ki-softwarequalitaet/"><span class="nav-title">KI &amp; Softwarequalität</span></a><a href="/kontakt/"><span class="nav-title">Kontakt</span></a></nav></details><div class="sidebar-content"><nav class="desktop-nav" aria-label="Hauptnavigation"><a href="/"><span class="nav-title">Start</span></a><a href="/ueber-mich/"><span class="nav-title">Über mich</span></a><a href="/karriere/"><span class="nav-title">Karriere</span></a><a href="/faehigkeiten/"><span class="nav-title">Fähigkeiten</span></a><a href="/projekte/" aria-current="page"><span class="nav-title">Projekte</span></a><a href="/schwerpunkte/"><span class="nav-title">Schwerpunkte</span></a><a href="/zertifikate/"><span class="nav-title">Zertifikate</span></a><a href="/ki-softwarequalitaet/"><span class="nav-title">KI &amp; Softwarequalität</span></a><a href="/kontakt/"><span class="nav-title">Kontakt</span></a></nav><div class="sidebar-note"><a href="https://tracht-digital.de">Tracht Digital Solutions<span aria-hidden="true"> ↗</span></a></div></div></aside><main data-astro-transition-scope="astro-m4cmtus4-4" id="main" tabindex="-1"><section class="page-heading"><a class="eyebrow" href="/projekte/">Projekte</a><h1 data-astro-transition-scope="astro-m3di6y5r-1">Tracht Digital Solutions</h1><span class="tds-brandbar page-rule" aria-hidden="true"></span><p>Meine Unternehmenswebsite: Leistungen, Projekte und Kontakt auf Deutsch und Englisch, gebaut mit Astro.</p></section><section class="detail-layout"><div><img class="project-image" src="/images/tds-hauptwebsite-2611e.webp" alt="Tracht Digital Solutions" width="1000" height="625"><section class="prose-section"><h2>Projekt</h2><p>Die Website zeigt Leistungen, Projekte und den Ablauf einer Zusammenarbeit. Ein Leistungsassistent und ein Fragebogen, der die Zeitersparnis ausrechnet, helfen beim Einstieg. Im Hero dreht sich ein Karussell mit Demos und Designstudien.</p></section><section class="prose-section"><h2>Technik</h2><p>Astro rendert die Seiten auf dem Server, ein Seiten-Cache liefert sie schnell aus. Das gemeinsame TDS-Designsystem bringt Farben, Bausteine und Übersetzungen mit.</p></section></div><aside class="detail-note"><span class="project-kind">Eigenes Projekt</span><h2>Live-Website</h2><p>Eigenes Unternehmen · Konzeption &amp; Entwicklung</p><div class="tags"><span>Astro</span><span>TypeScript</span><span>TDS Designsystem</span><span>GitHub Actions</span></div><a href="https://github.com/Tracht-Digital-Labs/tds-landingpage-frontend">GitHub<span aria-hidden="true"> ↗</span></a><a href="https://tracht-digital.de">Projektwebsite<span aria-hidden="true"> ↗</span></a></aside></section><a href="/projekte/" class="text-link">← Alle Projekte</a></main></div><footer><span>© 2026 Julian Tracht</span><div><a href="https://tracht-digital.de/legal/impressum">Impressum</a><a href="https://tracht-digital.de/legal/datenschutz">Datenschutz</a><a href="https://tracht-digital.de/legal/barrierefreiheit">Barrierefreiheit</a><button type="button" data-tds-consent-open class="consent-link">Cookie-Einstellungen</button></div></footer><div data-astro-transition-persist="consent" data-consent-host style="display: contents"></div><script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.DAx5bAwg.js"></script><script type="module" src="/_astro/Layout.astro_astro_type_script_index_1_lang.CFH33mo4.js"></script></body></html>

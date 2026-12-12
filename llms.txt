@@ -1,0 +1,123 @@
+# Julian Tracht
+
+> Julian Tracht, Freelance-Entwickler für C#/.NET, TypeScript und IT-Projektmanagement: remote in ganz Deutschland, vor Ort im Raum Hamburg.
+
+## Über
+
+- Julian Tracht, Fullstack-Entwickler & Projektmanagement
+- Selbstständig unter dem Namen Tracht Digital Solutions, mit Sitz in Schwarzenbek bei Hamburg
+- Einsatz: remote in ganz Deutschland, vor Ort im Raum Hamburg
+- Kontakt: kontakt@tracht-digital.de, Telefon +49 4151 8788264
+- Projektanfrage, auch zur Verfügbarkeit: https://freelance.tracht-digital.de/kontakt/
+- LinkedIn: https://www.linkedin.com/in/julian-tracht/
+- GitHub: https://github.com/jtracht
+- Sprachen der Website: Deutsch (Standard), Englisch
+
+## Schwerpunkte
+
+- **C#- und .NET-Entwicklung**: Freelance-Entwickler für C#, .NET und ASP.NET Core: Backend, Schnittstellen und Desktop-Software, remote in Deutschland oder vor Ort im Raum Hamburg.
+  https://freelance.tracht-digital.de/schwerpunkte/csharp-dotnet/
+  (English: https://freelance.tracht-digital.de/en/focus/csharp-dotnet/)
+- **Frontend mit TypeScript, Vue und React**: Freelance-Entwickler für Frontends mit TypeScript, Vue.js, React und Astro: Webanwendungen und Komponenten, remote oder vor Ort im Raum Hamburg.
+  https://freelance.tracht-digital.de/schwerpunkte/typescript-frontend/
+  (English: https://freelance.tracht-digital.de/en/focus/typescript-frontend/)
+- **IT-Projektmanagement**: Freelance IT-Projektmanagement mit Entwicklerhintergrund: Anforderungen klären, Projekte planen und bis zur Umsetzung begleiten, remote oder im Raum Hamburg.
+  https://freelance.tracht-digital.de/schwerpunkte/it-projektmanagement/
+  (English: https://freelance.tracht-digital.de/en/focus/it-projektmanagement/)
+
+## Seiten
+
+- **Über mich**: Von LEGO Mindstorms zur Softwareentwicklung: meine Geschichte, Motivation und die Werte Qualität, Transparenz und Fairness.
+  https://freelance.tracht-digital.de/ueber-mich/
+  (English: https://freelance.tracht-digital.de/en/about/)
+- **Karriere**: Mein beruflicher Weg: Selbstständigkeit, Backend- und Frontend-Entwicklung sowie Ausbildung zum Fachinformatiker.
+  https://freelance.tracht-digital.de/karriere/
+  (English: https://freelance.tracht-digital.de/en/career/)
+- **Fähigkeiten**: Mein technisches Profil: Technologien, Schnittstellen, E-Commerce, Projektmanagement und Softwarequalität mit interaktiven Filtern.
+  https://freelance.tracht-digital.de/faehigkeiten/
+  (English: https://freelance.tracht-digital.de/en/skills/)
+- **Projekte**: Individuelle Softwareentwicklung von der Anforderung bis zur Umsetzung. Ein Einblick in meine Arbeitsweise und Projektgespräche.
+  https://freelance.tracht-digital.de/projekte/
+  (English: https://freelance.tracht-digital.de/en/projects/)
+- **Schwerpunkte**: Wofür Sie mich als Freelancer buchen können: C#- und .NET-Entwicklung, Frontends mit TypeScript, Vue und React sowie IT-Projektmanagement.
+  https://freelance.tracht-digital.de/schwerpunkte/
+  (English: https://freelance.tracht-digital.de/en/focus/)
+- **Zertifikate**: 13 Weiterbildungszertifikate in Projektmanagement, Softwareentwicklung, Cloud, Datenanalyse, KI und Sicherheit.
+  https://freelance.tracht-digital.de/zertifikate/
+  (English: https://freelance.tracht-digital.de/en/certifications/)
+- **KI & Softwarequalität**: Meine Haltung zu KI in der Softwareentwicklung: schneller arbeiten, Architektur verstehen und Qualität verantwortungsvoll prüfen.
+  https://freelance.tracht-digital.de/ki-softwarequalitaet/
+  (English: https://freelance.tracht-digital.de/en/ai-software-quality/)
+
+## Stationen
+
+- **Tracht Digital Solutions** (Seit Ende 2024): Selbstständig · Softwareentwicklung & Digitalisierung
+  https://freelance.tracht-digital.de/karriere/tracht-digital-solutions/
+  (English: https://freelance.tracht-digital.de/en/career/tracht-digital-solutions/)
+- **amotIQ automotive GmbH** (11/2023 – 06/2024): Backend-Entwickler
+  https://freelance.tracht-digital.de/karriere/amotiq/
+  (English: https://freelance.tracht-digital.de/en/career/amotiq/)
+- **Maverick Media Consulting GmbH** (07/2021 – 11/2023): Frontend-Entwickler
+  https://freelance.tracht-digital.de/karriere/maverick/
+  (English: https://freelance.tracht-digital.de/en/career/maverick/)
+- **PAV Card GmbH** (08/2018 – 06/2021): Ausbildung · Fachinformatiker Anwendungsentwicklung
+  https://freelance.tracht-digital.de/karriere/pav-card/
+  (English: https://freelance.tracht-digital.de/en/career/pav-card/)
+
+## Projekte
+
+45 freigegebene Projekte, alle mit eigener Seite: https://freelance.tracht-digital.de/projekte/
+
+### Kundenprojekte
+
+- **Toner-Tintenoffice**: Ein von mir gebauter Onlineshop für Toner, Tintenpatronen und Bürobedarf.
+  https://freelance.tracht-digital.de/projekte/toner-tintenoffice/
+- **Hof Meerheck**: Überarbeitung und laufende Betreuung einer bestehenden Website für eine Schäferei mit Direktvermarktung.
+  https://freelance.tracht-digital.de/projekte/hof-meerheck/
+- **Astera GbR**: Zweisprachige Firmenwebsite auf TYPO3 14 für Software-Audits und individuelle Softwareentwicklung.
+  https://freelance.tracht-digital.de/projekte/astera/
+- **KI-Produkttexte mit n8n und lokalem LLM**: Ein n8n-Workflow, der mit einem lokal betriebenen Sprachmodell Verkaufs- und SEO-Texte für einen fünfstelligen Artikelbestand erzeugt.
+  https://freelance.tracht-digital.de/projekte/ki-produkttexte/
+- **Portfolio für einen Fotografen**: Eine neue Portfolio-Website mit Astro und dem Headless CMS Storyblok, die der Fotograf selbst pflegt.
+  https://freelance.tracht-digital.de/projekte/fotografen-portfolio/
+- **Shopware-6-Shop von Grund auf**: Vollständige Einrichtung eines neuen Onlineshops: Design, Katalog, Zahlung, Versand, SEO und Dokumentation.
+  https://freelance.tracht-digital.de/projekte/shopware-onlineshop/
+- **TYPO3-Websites: Neubau und Erweiterung**: Eine TYPO3-Website mit eigenem Designkonzept neu gebaut, dazu Wartung und Erweiterung bestehender TYPO3-Auftritte.
+  https://freelance.tracht-digital.de/projekte/typo3-websites/
+- **Erweiterungen für React-Anwendungen**: Neue Komponenten, Funktionen und Fehlerbehebungen in bestehenden React-Anwendungen von Kunden.
+  https://freelance.tracht-digital.de/projekte/react-erweiterungen/
+- **Website-Support, Notfälle & Hosting**: Kurzfristige Hilfe bei ausgefallenen Websites, fehlerhaften Updates, Plugins, Schnittstellen und Hosting-Problemen.
+  https://freelance.tracht-digital.de/projekte/website-support/
+- **Website- und Datenbankmigrationen**: Geplante Umzüge von Websites und Datenbanken mit Backups, Testlauf in Staging und Prüfung danach.
+  https://freelance.tracht-digital.de/projekte/datenbank-migrationen/
+- **Digitalisierungs- und Technologieberatung**: Beratung, ob und wie sich ein Vorhaben technisch umsetzen lässt: Lösungswege, Risiken und passende Technologien.
+  https://freelance.tracht-digital.de/projekte/digitalisierungsberatung/
+- **Automatisierte Produktdaten-Pipeline**: Anonymisierte Kundenreferenz: eine modulare Datenpipeline, die einen großen, wachsenden Artikelbestand aus vielen Quellen zusammenführt, prüft und für mehrere Vertriebskanäle aufbereitet.
+  https://freelance.tracht-digital.de/projekte/produktdaten-automatisierung/
+
+### Berufliche Projekte
+
+- **Microservices für eine Automotive-Supply-Chain-Software**: Backend-Funktionen, APIs und Camunda-Workflows für eine bereits produktiv eingesetzte Software.
+  https://freelance.tracht-digital.de/projekte/automotive-microservices/
+- **Vue-Komponentenbibliothek und Migration auf Vue 3**: Eine unternehmensweite UI-Bibliothek erweitert und von Vue 2 auf Vue 3 mit TypeScript gebracht.
+  https://freelance.tracht-digital.de/projekte/vue-komponentenbibliothek/
+- **Verwaltungssoftware für einen Finanzdienstleister**: Ein umfangreiches Vue-Frontend für Kunden-, Dokumenten- und Stammdaten, bis in den Pilotbetrieb beim Kunden.
+  https://freelance.tracht-digital.de/projekte/verwaltungssoftware-finanz/
+- **Digitaler Laufzettel für interne Freigaben**: Mein IHK-Abschlussprojekt: ein papierbasierter Freigabeprozess über mehrere Abteilungen als Webanwendung.
+  https://freelance.tracht-digital.de/projekte/digitaler-laufzettel/
+- **Desktop-Werkzeug für Druckprotokolle**: Eine selbst entwickelte Windows-Anwendung, mit der die EDV Druck- und Produktionsdaten prüft und Protokolle erzeugt.
+  https://freelance.tracht-digital.de/projekte/druckprotokoll-werkzeug/
+- **Prüfung und Bereinigung von Massendaten**: Werkzeuge für Datenlieferungen mit über acht Millionen Datensätzen: Mapping, Dubletten, Plausibilität und Statistiken.
+  https://freelance.tracht-digital.de/projekte/massendaten-pruefung/
+- **Magento-2-Shops: Mailinglotsen.de und AllProMed**: Bei PAV Card: der B2C-Shop Mailinglotsen.de für Druckdienstleistungen im Zweierteam und Anpassungen am bestehenden Shop von AllProMed.
+  https://freelance.tracht-digital.de/projekte/magento-shops/
+- **Visual Basic nach C# und Druckdaten-Workflows**: Bei PAV Card: alte Visual-Basic-, C- und C++-Programme in strukturierte C#/.NET-Anwendungen übersetzt und dynamische Drucklayouts für industrielle Druckprozesse gebaut.
+  https://freelance.tracht-digital.de/projekte/druck-und-legacy-automation/
+
+Weitere Projekte (Eigenes Projekt: 14, Demo: 4, Designstudie: 5, In Entwicklung: 2) stehen auf der Übersicht.
+
+## Für Betriebe
+
+Unter dem Namen Tracht Digital Solutions entwickle ich Websites und Onlineshops für kleine und mittlere Betriebe, betreue sie nach dem Start und digitalisiere Abläufe.
+Leistungen und Preise: https://tracht-digital.de/
+(Eigene llms.txt: https://tracht-digital.de/llms.txt)
