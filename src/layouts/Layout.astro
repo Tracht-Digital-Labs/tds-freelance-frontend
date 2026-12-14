@@ -22,6 +22,7 @@ import {
   type Locale,
   type ViewId,
 } from '../data/content';
+import { faqSchema, homeFaq } from '../data/faq';
 interface Props {
   lang: Locale;
   view: ViewId;
@@ -124,20 +125,13 @@ const schema = {
           },
         ]
       : []),
+    // The page's questions: a focus area's three, or the client questions
+    // the home page shows (2026-12-14).
     ...(currentFocus
-      ? [
-          {
-            '@type': 'FAQPage',
-            '@id': `${canonical}#faq`,
-            inLanguage: lang,
-            mainEntity: currentFocus.faq.map((item) => ({
-              '@type': 'Question',
-              name: item.question[lang],
-              acceptedAnswer: { '@type': 'Answer', text: item.answer[lang] },
-            })),
-          },
-        ]
-      : []),
+      ? [faqSchema(currentFocus.faq, lang, `${canonical}#faq`)]
+      : view === 'home' && !notFound
+        ? [faqSchema(homeFaq, lang, `${canonical}#faq`)]
+        : []),
     ...(view === 'home'
       ? []
       : [

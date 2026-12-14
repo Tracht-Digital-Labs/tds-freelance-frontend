@@ -36,7 +36,7 @@ export const focusSchema = z.object({
 });
 export type Focus = z.infer<typeof focusSchema>;
 
-const remote = {
+export const remote = {
   question: l(
     'Arbeiten Sie remote oder vor Ort?',
     'Do you work remotely or on site?',
