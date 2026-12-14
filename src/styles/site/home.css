@@ -50,6 +50,22 @@
   gap: 16px 24px;
   margin-top: 28px;
 }
+/* The proof line under the buttons (2026-12-14): facts from the data,
+   separated by a middle dot that is decoration, not text. */
+.hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+.hero-proof li:not(:last-child)::after {
+  content: "·" / "";
+  margin: 0 10px;
+}
 .portrait-stage {
   position: relative;
   min-height: 540px;

@@ -8,6 +8,7 @@ import {
   type Locale,
 } from '../../data/content';
 import { homeFaq } from '../../data/faq';
+import { heroProof } from '../../data/heroProof';
 
 interface Props {
   lang: Locale;
@@ -42,10 +43,22 @@ const { lang } = Astro.props;
       >
         {copy('view-request-project', lang)} <span aria-hidden="true">↗</span>
       </a>
+      {/* The two things a recruiter looks for first (2026-12-14): the
+          request and the project profile to pass on. */}
+      <a
+        class="button secondary"
+        href={`/julian-tracht-projektprofil-${lang}.pdf`}
+        data-track="freelance-profile-pdf-home"
+      >
+        {copy('view-project-profile-pdf', lang)} <span aria-hidden="true">↓</span>
+      </a>
       <a class="text-link" href={pathFor('projects', lang)}>
         {copy('view-explore-projects', lang)} <span aria-hidden="true">→</span>
       </a>
     </div>
+    <ul class="hero-proof">
+      {heroProof(lang).map((item) => <li>{item}</li>)}
+    </ul>
   </div>
   <div class="portrait-stage">
     <div class="portrait-orbit" aria-hidden="true"></div>
