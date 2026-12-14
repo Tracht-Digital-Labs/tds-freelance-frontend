@@ -12,6 +12,7 @@
 import { career } from './career';
 import { pathFor, profile, views } from './content';
 import { copy } from './editorial';
+import { homeFaq } from './faq';
 import { focusAreas } from './focus';
 import type { Locale } from './locale';
 import {
@@ -102,6 +103,10 @@ export function renderLlmsTxt(): string {
     `- Freelancermap: ${profile.freelancermap}`,
     `- GitHub: ${profile.github}`,
     '- Sprachen der Website: Deutsch (Standard), Englisch',
+    '',
+    '## Häufige Fragen von Auftraggebern',
+    '',
+    ...homeFaq.map((item) => `- **${item.question.de}** ${item.answer.de}`),
     '',
     '## Schwerpunkte',
     '',
