@@ -98,6 +98,8 @@ export function renderLlmsTxt(): string {
     `- Kontakt: ${profile.email}, Telefon ${profile.phone}`,
     `- Projektanfrage, auch zur Verfügbarkeit: ${url(pathFor('contact', 'de'))}`,
     `- LinkedIn: ${profile.linkedin}`,
+    `- Xing: ${profile.xing}`,
+    `- Freelancermap: ${profile.freelancermap}`,
     `- GitHub: ${profile.github}`,
     '- Sprachen der Website: Deutsch (Standard), Englisch',
     '',

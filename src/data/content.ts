@@ -21,6 +21,7 @@ export const profile = {
   mobile: '+49 178 822 4022',
   github: 'https://github.com/jtracht',
   linkedin: 'https://www.linkedin.com/in/julian-tracht/',
+  xing: 'https://www.xing.com/profile/Julian_Tracht073797',
   freelancermap:
     'https://www.freelancermap.de/profil/fullstack-entwickler-und-projektmanager',
   role: l(
