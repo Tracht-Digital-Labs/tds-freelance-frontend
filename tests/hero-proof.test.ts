@@ -24,3 +24,8 @@ test('the home page renders the proof line and links the PDF of its language', (
   assert.match(view, /julian-tracht-projektprofil-\$\{lang\}\.pdf/);
   assert.ok(!/\d+ Zertifikate|since 20\d\d/.test(view), 'no typed-in numbers');
 });
+
+test('the proof line says travel beyond Hamburg is on request (stated 2026-12-15)', () => {
+  assert.ok(heroProof('de').some((item) => item.includes('bundesweit auf Anfrage')));
+  assert.ok(heroProof('en').some((item) => item.includes('nationwide on request')));
+});

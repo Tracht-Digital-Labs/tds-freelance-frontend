@@ -95,7 +95,7 @@ export function renderLlmsTxt(): string {
     '',
     `- ${profile.name}, ${profile.role.de}`,
     `- Selbstständig unter dem Namen ${profile.company}, mit Sitz in ${profile.city} bei Hamburg`,
-    '- Einsatz: remote in ganz Deutschland, vor Ort im Raum Hamburg',
+    '- Einsatz: remote in ganz Deutschland, vor Ort im Raum Hamburg, bundesweit vor Ort auf Anfrage',
     `- Kontakt: ${profile.email}, Telefon ${profile.phone}`,
     `- Projektanfrage, auch zur Verfügbarkeit: ${url(pathFor('contact', 'de'))}`,
     `- LinkedIn: ${profile.linkedin}`,

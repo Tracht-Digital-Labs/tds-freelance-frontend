@@ -42,8 +42,8 @@ export const remote = {
     'Do you work remotely or on site?',
   ),
   answer: l(
-    'Beides: remote für Projekte in ganz Deutschland, vor Ort im Raum Hamburg nach Absprache.',
-    'Both: remotely for projects across Germany, and on site in the Hamburg area by arrangement.',
+    'Beides: remote für Projekte in ganz Deutschland, vor Ort im Raum Hamburg und auf Anfrage auch bundesweit.',
+    'Both: remotely for projects across Germany, on site in the Hamburg area and, on request, anywhere in Germany.',
   ),
 };
 
