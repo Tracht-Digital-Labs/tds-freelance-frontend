@@ -22,7 +22,7 @@ export function heroProof(lang: Locale): string[] {
       `In software development since ${careerStartYear}`,
     )[lang],
     l('Remote bundesweit', 'Remote across Germany')[lang],
-    l('Vor Ort im Raum Hamburg', 'On site in the Hamburg area')[lang],
+    l('Vor Ort im Raum Hamburg, bundesweit auf Anfrage', 'On site in the Hamburg area, nationwide on request')[lang],
     l(
       `${certificates.length} Zertifikate`,
       `${certificates.length} certificates`,
