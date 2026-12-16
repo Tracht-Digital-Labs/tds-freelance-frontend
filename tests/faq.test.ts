@@ -44,3 +44,10 @@ test('the home page, its FAQPage and llms.txt use the same list', () => {
   for (const item of homeFaq)
     assert.ok(llms.includes(item.question.de), item.question.de);
 });
+
+test('the AI answer says how sensitive data and quality are handled (2026-12-16)', () => {
+  const ai = homeFaq.find((i) => i.question.de.includes('KI'))!;
+  assert.match(ai.answer.de, /lokale KI/);
+  assert.match(ai.answer.de, /Pull Requests/);
+  assert.match(ai.answer.en, /local AI/);
+});
