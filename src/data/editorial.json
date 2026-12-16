@@ -100,16 +100,12 @@
     "en": "AI"
   },
   "view-ai-as-a-tool-responsibility-stays": {
-    "de": "Wie ich mit KI-generiertem Code umgehe",
-    "en": "How I handle AI-generated code"
-  },
-  "view-why-faster-code-needs-understanding-and-validation-to-become-good-software": {
-    "de": "Warum schnellerer Code erst durch Verständnis und Prüfung zu guter Software wird.",
-    "en": "Why faster code needs understanding and validation to become good software."
+    "de": "KI als Werkzeug: wie ich sie einsetze",
+    "en": "AI as a tool: how I use it"
   },
   "view-my-approach": {
-    "de": "Meine Haltung",
-    "en": "My approach"
+    "de": "Meine Arbeitsweise",
+    "en": "How I work"
   },
   "view-something-good-starts-with-a-clear-idea": {
     "de": "Ein Projekt oder eine Stelle besprechen",
@@ -360,24 +356,8 @@
     "en": "No matching certificates found. Try adjusting the filters."
   },
   "view-my-approach-alternative": {
-    "de": "Haltung",
-    "en": "Approach"
-  },
-  "view-ai-speeds-up-development-it-doesn-t-take-responsibility": {
-    "de": "KI in der Softwareentwicklung: meine Haltung",
-    "en": "AI in software development: my approach"
-  },
-  "view-i-m-open-to-ai-and-interested-in-exploring-its-possibilities-my-standard-remains-the": {
-    "de": "KI gegenüber bin ich offen und beschäftige mich intensiv mit ihren Möglichkeiten. Gleichzeitig bleibt mein Maßstab derselbe: Code muss zur Aufgabe passen, verstanden werden und überprüfbar sein.",
-    "en": "I’m open to AI and interested in exploring its possibilities. My standard remains the same: code must fit the task, be understood and be open to validation."
-  },
-  "view-a-tool-for-better-work": {
-    "de": "Ein Werkzeug für bessere Arbeit",
-    "en": "A tool for better work"
-  },
-  "view-ai-can-help-structure-ideas-explore-alternatives-document-decisions-and-draft-code-it": {
-    "de": "KI kann beim Strukturieren von Ideen, bei Varianten, Dokumentation und beim Entwurf von Code helfen. Besonders interessant wird sie dort, wo sie Raum für die eigentliche Denkarbeit schafft. Welche Werkzeuge sinnvoll sind, hängt von Aufgabe, Daten und Umfeld ab.",
-    "en": "AI can help structure ideas, explore alternatives, document decisions and draft code. It is particularly useful when it creates room for deeper thinking. The right tools depend on the task, data and context."
+    "de": "Arbeitsweise",
+    "en": "How I work"
   },
   "view-architecture-before-volume": {
     "de": "Architektur vor Code-Menge",
@@ -387,25 +367,9 @@
     "de": "Viele generierte Zeilen sind kein Qualitätsnachweis. Ohne klare Grenzen, passende Schnittstellen und ein verständliches Datenmodell entstehen leicht doppelte Logik und technische Schulden. Entscheidungen brauchen eine Begründung, die auch nach dem nächsten Prompt trägt.",
     "en": "A large volume of generated code is not evidence of quality. Without clear boundaries, suitable interfaces and an understandable data model, duplication and technical debt can build up quickly. Decisions need reasons that survive the next prompt."
   },
-  "view-validation-means-understanding": {
-    "de": "Prüfen heißt verstehen",
-    "en": "Validation means understanding"
-  },
-  "view-i-consider-requirements-code-review-meaningful-tests-and-integration-and-security-che": {
-    "de": "Fachliche Anforderungen, Code-Review, sinnvolle Tests und die Prüfung von Integration und Sicherheit halte ich für unverzichtbar. Tests müssen das erwartete Verhalten prüfen, nicht bloß den generierten Code bestätigen. Kritische Pfade verdienen besondere Aufmerksamkeit.",
-    "en": "I consider requirements, code review, meaningful tests, and integration and security checks essential. Tests should check the expected behaviour rather than simply confirm what the generated code does. Critical paths deserve particular attention."
-  },
-  "view-human-oversight-remains-essential": {
-    "de": "Menschliche Kontrolle bleibt zentral",
-    "en": "Human oversight remains essential"
-  },
-  "view-developers-remain-responsible-for-correctness-maintainability-and-the-overall-system": {
-    "de": "Entwickler tragen Verantwortung für Korrektheit, Wartbarkeit und das Gesamtsystem. Ungeprüft übernommener Code kann Fehler und Unsicherheit vervielfachen. Für mich ist KI deshalb ein Werkzeug in einem kontrollierten Entwicklungsprozess, mit nachvollziehbaren Entscheidungen und bewusster Freigabe.",
-    "en": "Developers remain responsible for correctness, maintainability and the overall system. Unreviewed code can multiply mistakes and uncertainty. For me, AI belongs in a controlled development process, with traceable decisions and deliberate approval."
-  },
   "view-this-page-describes-my-personal-approach-to-software-development": {
-    "de": "Diese Seite beschreibt meine persönliche Haltung zur Nutzung von KI in der Softwareentwicklung.",
-    "en": "This page describes my personal approach to using AI in software development."
+    "de": "Diese Seite beschreibt, wie ich KI in meinen Projekten einsetze.",
+    "en": "This page describes how I use AI in my projects."
   },
   "view-for-businesses-clients": {
     "de": "Für Unternehmen und Auftraggeber",
@@ -594,5 +558,49 @@
   "view-see-services": {
     "de": "Leistungen ansehen",
     "en": "View services"
+  },
+  "view-ai-home-teaser": {
+    "de": "KI unterstützt Programmierung und Organisation. Sensible Daten bleiben lokal, Tests und Pull Requests sichern die Qualität.",
+    "en": "AI supports programming and organisation. Sensitive data stays local; tests and pull requests secure the quality."
+  },
+  "view-ai-heading": {
+    "de": "KI als Werkzeug in der Softwareentwicklung",
+    "en": "AI as a tool in software development"
+  },
+  "view-ai-intro": {
+    "de": "KI unterstützt mich beim Programmieren und in der Organisation. Welche Daten sie zu sehen bekommt, entscheide ich vorher, und jede Änderung läuft durch Tests und einen Pull Request. So setze ich Entwicklungen schnell um, ohne bei der Qualität nachzugeben.",
+    "en": "AI supports my programming and my organisation. I decide beforehand which data it gets to see, and every change goes through tests and a pull request. That lets me deliver quickly without lowering the quality bar."
+  },
+  "view-ai-use-title": {
+    "de": "Wofür ich KI nutze",
+    "en": "What I use AI for"
+  },
+  "view-ai-use-text": {
+    "de": "Beim Programmieren hilft KI bei Entwürfen, beim Umbau bestehenden Codes, beim Schreiben von Tests und bei der Dokumentation. In der Organisation hilft sie, Aufgaben zu planen und Anforderungen zu strukturieren. Architektur und Lösungsweg entscheide ich selbst.",
+    "en": "In programming, AI helps with drafts, reworking existing code, writing tests and documentation. In organisation, it helps plan tasks and structure requirements. I decide the architecture and the approach myself."
+  },
+  "view-ai-data-title": {
+    "de": "Sensible Daten bleiben geschützt",
+    "en": "Sensitive data stays protected"
+  },
+  "view-ai-data-text": {
+    "de": "Vor jedem Einsatz wäge ich ab, welche Daten sensibel sind, etwa personenbezogene Daten, Zugangsdaten oder vertrauliche Geschäftsinformationen. Solche Daten gehen an keinen KI-Dienst im Internet. Je nach Fall nutze ich dafür eine lokale KI auf eigener Hardware oder erledige den Schritt von Hand.",
+    "en": "Before every use I weigh up which data is sensitive, such as personal data, credentials or confidential business information. Such data never goes to an AI service on the internet. Depending on the case, I use a local AI on my own hardware or do the step by hand."
+  },
+  "view-ai-quality-title": {
+    "de": "Tests und Pull Requests",
+    "en": "Tests and pull requests"
+  },
+  "view-ai-quality-text": {
+    "de": "Zur Qualitätskontrolle baue ich Tests ein, die das erwartete Verhalten prüfen, nicht bloß den generierten Code bestätigen. Änderungen laufen als Pull Request durch eine Prüfung, bevor sie zusammengeführt werden. Einen Vorschlag der KI übernehme ich erst, wenn ich ihn verstanden habe.",
+    "en": "For quality control I add tests that check the expected behaviour rather than simply confirm the generated code. Changes go through review as a pull request before they are merged. I only accept a suggestion from the AI once I understand it."
+  },
+  "view-ai-outcome-title": {
+    "de": "Was Sie davon haben",
+    "en": "What you get from it"
+  },
+  "view-ai-outcome-text": {
+    "de": "Diese Arbeitsweise macht es möglich, Entwicklungen schnell und in hoher Qualität umzusetzen. Die Verantwortung für das Ergebnis trage ich, nicht das Werkzeug.",
+    "en": "Working this way lets me deliver development work quickly and to a high standard. The responsibility for the result is mine, not the tool’s."
   }
 }

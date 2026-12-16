@@ -134,12 +134,12 @@ export const views = [
     paths: { de: '/ki-softwarequalitaet/', en: '/en/ai-software-quality/' },
     title: l('KI & Softwarequalität', 'AI & software quality'),
     seoTitle: l(
-      'KI in der Softwareentwicklung: Haltung und Qualität',
-      'AI in software development: approach and quality',
+      'KI als Werkzeug in der Softwareentwicklung',
+      'AI as a tool in software development',
     ),
     description: l(
-      'Meine Haltung zu KI in der Softwareentwicklung: schneller arbeiten, Architektur verstehen und Qualität verantwortungsvoll prüfen.',
-      'My approach to AI in software development: work faster, understand the architecture and take responsibility for quality.',
+      'Wie ich KI beim Programmieren und Organisieren einsetze: sensible Daten nur lokal oder von Hand, Qualität durch Tests und Pull Requests.',
+      'How I use AI for programming and organisation: sensitive data only locally or by hand, quality through tests and pull requests.',
     ),
   },
   {

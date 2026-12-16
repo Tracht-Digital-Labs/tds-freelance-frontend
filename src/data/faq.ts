@@ -42,6 +42,13 @@ export const homeFaq: FaqItem[] = z
       ),
     },
     {
+      question: l('Setzen Sie KI ein?', 'Do you use AI?'),
+      answer: l(
+        'Ja, als Werkzeug beim Programmieren und in der Organisation. Sensible Daten gehen an keinen KI-Dienst im Internet: Dafür nutze ich eine lokale KI oder arbeite von Hand. Tests und Pull Requests sichern die Qualität.',
+        'Yes, as a tool for programming and organisation. Sensitive data never goes to an AI service on the internet: for that I use a local AI or work by hand. Tests and pull requests secure the quality.',
+      ),
+    },
+    {
       question: l('Wie wird abgerechnet?', 'How is the work billed?'),
       answer: l(
         'Je nach Vereinbarung: Das Abrechnungsmodell legen wir für jedes Projekt gemeinsam fest.',
