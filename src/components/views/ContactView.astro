@@ -1,6 +1,6 @@
 ---
 import { copy } from '../../data/editorial';
-import { profile, contactUrl, type Locale } from '../../data/content';
+import { profile, contactUrl, networkUrl, type Locale } from '../../data/content';
 
 interface Props {
   lang: Locale;
@@ -84,6 +84,18 @@ const { lang } = Astro.props;
         <a href={profile.github}>GitHub<span aria-hidden="true"> ↗</span></a>
         <a href={profile.freelancermap}>Freelancermap<span aria-hidden="true"> ↗</span></a>
       </div>
+    </div>
+  </section>
+  <section class="contact-details contact-network">
+    <div>
+      <span class="tiny-label">{copy('view-for-freelancers', lang)}</span>
+      <h2>{copy('view-network-heading', lang)}</h2>
+    </div>
+    <div>
+      <p>{copy('view-network-text', lang)}</p>
+      <a href={networkUrl(lang)} data-track="freelance-network">
+        {copy('view-network-link', lang)}<span aria-hidden="true"> ↗</span>
+      </a>
     </div>
   </section>
 </>

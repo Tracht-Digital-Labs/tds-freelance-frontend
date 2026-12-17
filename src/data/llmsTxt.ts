@@ -10,7 +10,7 @@
  * project request instead.
  */
 import { career } from './career';
-import { pathFor, profile, views } from './content';
+import { networkUrl, pathFor, profile, views } from './content';
 import { copy } from './editorial';
 import { homeFaq } from './faq';
 import { focusAreas } from './focus';
@@ -129,6 +129,7 @@ export function renderLlmsTxt(): string {
     copy('view-under-the-name-tracht-digital-solutions', 'de'),
     'Leistungen und Preise: https://tracht-digital.de/',
     '(Eigene llms.txt: https://tracht-digital.de/llms.txt)',
+    `Freelancer-Netzwerk für Entwickler, die bei größeren Aufträgen mitarbeiten möchten: ${networkUrl('de')}`,
     '',
   ].join('\n');
 }

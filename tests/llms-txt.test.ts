@@ -28,3 +28,7 @@ test('llms.txt states no rate and no availability', () => {
 test('llms.txt bridges to the service offer', () => {
   assert.ok(text.includes('https://tracht-digital.de/'));
 });
+
+test('llms.txt points developers to the freelancer network', () => {
+  assert.ok(text.includes('https://tracht-digital.de/freelancer-netzwerk'));
+});

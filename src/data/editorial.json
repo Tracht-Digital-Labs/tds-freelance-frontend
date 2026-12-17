@@ -395,6 +395,22 @@
     "de": "Eine Aufgabe, bei der technische Tiefe und der Blick auf das Projekt zusammenkommen.",
     "en": "A role that brings together technical depth and an understanding of the whole project."
   },
+  "view-for-freelancers": {
+    "de": "Für Freelancer",
+    "en": "For freelancers"
+  },
+  "view-network-heading": {
+    "de": "Bei größeren Projekten mitarbeiten",
+    "en": "Work on larger projects"
+  },
+  "view-network-text": {
+    "de": "Braucht ein Auftrag mehr als eine Person, frage ich passende Entwicklerinnen und Entwickler aus meinem Netzwerk an. Die Eintragung ist unverbindlich und lässt sich jederzeit löschen.",
+    "en": "When an order needs more than one person, I ask matching developers from my network. Joining is non-binding and your entry can be deleted at any time."
+  },
+  "view-network-link": {
+    "de": "Ins Freelancer-Netzwerk eintragen",
+    "en": "Join the freelancer network"
+  },
   "view-connect-directly": {
     "de": "Direkt",
     "en": "Direct"

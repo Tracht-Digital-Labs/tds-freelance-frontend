@@ -198,6 +198,15 @@ export function contactUrl(lang: Locale, purpose: ContactPurpose = 'general') {
   });
   return `${base}?${query}#contact`;
 }
+/**
+ * The freelancer network on tracht-digital.de (2026-12-16): freelance
+ * developers sign up there for orders that need more than one person.
+ */
+export function networkUrl(lang: Locale) {
+  return lang === 'en'
+    ? 'https://tracht-digital.de/en/freelancer-network'
+    : 'https://tracht-digital.de/freelancer-netzwerk';
+}
 export function validateContent() {
   for (const [name, items] of Object.entries({
     career,
