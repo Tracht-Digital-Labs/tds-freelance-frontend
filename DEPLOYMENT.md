@@ -22,6 +22,8 @@ Only manual `release.yml` publishes `release` and calls a hosting webhook.
    the home page. Configure the 404 document and equivalent security headers for
    nginx or any host that ignores Apache .htaccess. Disable caching for
    `build-info.json`; hashed `_astro/` assets may use immutable caching.
+   On a Plesk domain with Phusion Passenger enabled, `.htaccess` turns it off
+   (`PassengerEnabled off`); otherwise every missing path answers 500, not 404.
 6. Keep the previous release artifact for rollback and define an atomic publish
    mechanism on the host. A Plesk deployment should copy the checkout to the
    configured document root. The actual host has not been accessed in this task.

@@ -1,4 +1,14 @@
 # Apache/Plesk static document root. No SPA rewrite: every route has HTML.
+#
+# The host has Phusion Passenger enabled for the domain (2026-12-17). Without
+# this, every request Apache cannot answer from a file (a missing page, a
+# directory URL without its trailing slash) goes to Passenger, which has no app
+# here and answers 500 instead of the 404 below or mod_dir's 301. The
+# landingpage needed the same line while it was static. Wrapped in IfModule so
+# a host without Passenger ignores it.
+<IfModule mod_passenger.c>
+ PassengerEnabled off
+</IfModule>
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 # Name UTF-8 in the Content-Type header (2026-11-13; SEO checkers flagged its absence).
