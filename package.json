@@ -43,6 +43,6 @@
     "typescript": "6.0.3"
   },
   "overrides": {
-    "playwright-core": "1.62.1"
+    "playwright-core": "$@playwright/test"
   }
 }
