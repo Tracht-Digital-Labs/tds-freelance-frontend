@@ -34,11 +34,15 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 24px;
 }
+/* No clip: the card's hover hold (tds-shared `base/hover-hold.css`) reaches
+   past its edge, so the label strip rounds its own top corners instead. */
 .certificate-card {
   align-self: start;
-  overflow: hidden;
   border-radius: var(--tds-radius-card);
   background: var(--color-soft);
+}
+.certificate-card > .certificate-label {
+  border-radius: var(--tds-radius-card) var(--tds-radius-card) 0 0;
 }
 .certificate-label {
   display: flex;
