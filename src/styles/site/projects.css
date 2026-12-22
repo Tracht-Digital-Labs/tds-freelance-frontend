@@ -5,13 +5,18 @@
   gap: 28px;
   margin-bottom: 48px;
 }
+/* No clip: the card's hover hold (tds-shared `base/hover-hold.css`) reaches
+   past its edge, so the picture rounds its own top corners instead. */
 .project-card {
   display: flex;
   flex-direction: column;
-  overflow: hidden;
   padding-bottom: 8px;
   border-radius: var(--tds-radius-card);
   background: var(--color-soft);
+}
+.project-card > :is(img, .project-cover):first-child {
+  overflow: hidden;
+  border-radius: var(--tds-radius-card) var(--tds-radius-card) 0 0;
 }
 .project-card--featured {
   grid-column: 1 / -1;

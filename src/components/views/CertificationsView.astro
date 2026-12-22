@@ -63,7 +63,7 @@ const date = (value: string) =>
     <div class="certificate-grid">
       {certificates.map((c, i) => (
         <article
-          class:list={['certificate-card', { highlight: i < 3 }]}
+          class:list={['certificate-card', 'tds-hover-hold', { highlight: i < 3 }]}
           data-filter-item
           data-category={c.category}
           data-search-text={`${c.title} ${c.issuer} ${c.skills.join(' ')}`}
