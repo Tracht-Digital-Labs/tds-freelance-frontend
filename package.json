@@ -43,6 +43,10 @@
     "typescript": "6.0.3"
   },
   "overrides": {
-    "playwright-core": "$@playwright/test"
+    "playwright-core": "$@playwright/test",
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.0.0"
+    }
   }
 }
