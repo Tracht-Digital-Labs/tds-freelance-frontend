@@ -587,6 +587,14 @@
     "de": "KI unterstützt mich beim Programmieren und in der Organisation. Welche Daten sie zu sehen bekommt, entscheide ich vorher, und jede Änderung läuft durch Tests und einen Pull Request. So setze ich Entwicklungen schnell um, ohne bei der Qualität nachzugeben.",
     "en": "AI supports my programming and my organisation. I decide beforehand which data it gets to see, and every change goes through tests and a pull request. That lets me deliver quickly without lowering the quality bar."
   },
+  "view-ai-background-title": {
+    "de": "Mein Weg zur KI",
+    "en": "How I got into AI"
+  },
+  "view-ai-background-text": {
+    "de": "Mit KI beschäftige ich mich von Anfang an. In der Ausbildung hat mich das Thema gepackt, danach habe ich mich immer tiefer eingearbeitet. Inzwischen habe ich große Sprachmodelle (LLMs) aufgebaut und integriert, im produktiven Einsatz und privat.",
+    "en": "I have been working with AI from the start. The subject caught my interest during my apprenticeship, and I have gone deeper into it ever since. By now I have set up and integrated large language models (LLMs), both in production and privately."
+  },
   "view-ai-use-title": {
     "de": "Wofür ich KI nutze",
     "en": "What I use AI for"
