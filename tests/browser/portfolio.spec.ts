@@ -237,6 +237,17 @@ test('without JavaScript content, navigation and details remain available', asyn
   await expect(page.locator('.timeline-row')).toHaveCount(4);
   await context.close();
 });
+test('the German root stays German for an English browser without a choice', async ({
+  browser,
+}) => {
+  const context = await browser.newContext({ locale: 'en-US' });
+  const page = await context.newPage();
+  await page.goto('/');
+  await page.waitForLoadState('networkidle');
+  expect(new URL(page.url()).pathname).toBe('/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+  await context.close();
+});
 test('explicit language routes and reduced motion are respected', async ({
   page,
 }) => {
