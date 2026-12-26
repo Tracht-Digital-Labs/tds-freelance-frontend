@@ -48,10 +48,10 @@ Small TypeScript handlers enhance native details, filters and dialogs after each
 route announcements. Focus moves to main after a client route change without
 changing restored scroll position; the theme is retained before swaps.
 
-Explicit English/deep routes always win. Only an ambiguous root entry negotiates
-language, honoring a remembered selection before browser language. First-visit
-browser detection is guarded per session. Metadata stays deterministic and robots
-receive the static requested HTML. Theme uses shared pre-paint and write APIs;
+Explicit English/deep routes always win. Only the root entry follows a remembered
+language selection. The browser language is never consulted: Googlebot runs the
+script with `en-US`, so detection would turn the German root into a duplicate of
+`/en/`. Metadata stays deterministic. Theme uses shared pre-paint and write APIs;
 the portfolio does not start shared account synchronization or API requests.
 
 ## Deployment boundary

@@ -233,18 +233,13 @@ document.addEventListener('astro:page-load', () => {
     isNavigation = false;
   }
 });
-// Only the ambiguous root entry may negotiate language; explicit deep links win.
+// Only the root entry follows a remembered choice; explicit deep links win.
+// The browser language is not consulted: Googlebot renders with en-US, so the
+// German root would show the English page and count as its duplicate.
 try {
   if (location.pathname === '/') {
     const preference = localStorage.getItem('jt-locale') || readPrefs().locale;
-    const checked = sessionStorage.getItem('jt-language-checked');
-    sessionStorage.setItem('jt-language-checked', '1');
-    const chosen =
-      preference ||
-      (!checked && navigator.language.toLowerCase().startsWith('en')
-        ? 'en'
-        : 'de');
-    if (chosen === 'en') void navigate('/en/', { history: 'replace' });
+    if (preference === 'en') void navigate('/en/', { history: 'replace' });
   }
 } catch {
   /* Without storage the requested HTML language remains authoritative. */
