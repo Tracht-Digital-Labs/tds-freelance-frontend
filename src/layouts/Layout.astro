@@ -1,5 +1,6 @@
 ---
 import { copy } from '../data/editorial';
+import { documentTitle } from '../data/documentTitle';
 import displayFont from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-opsz-normal.woff2?url';
 import { ClientRouter } from 'astro:transitions';
 import {
@@ -28,6 +29,8 @@ interface Props {
   view: ViewId;
   detail?: string;
   title?: string;
+  /** The section a detail page belongs to, named in its `<title>` when it fits. */
+  section?: string;
   description?: string;
   notFound?: boolean;
 }
@@ -36,6 +39,7 @@ const {
   view,
   detail,
   title,
+  section,
   description,
   notFound = false,
 } = Astro.props;
@@ -47,6 +51,7 @@ const canonical = new URL(path, Astro.site).href;
 // Search term first (2026-12-03): "Freelance … C#/.NET" is what a hiring
 // team types, the navigation word ("Start") is not.
 const pageTitle = title ?? page.seoTitle[lang];
+const fullTitle = documentTitle(pageTitle, section);
 const desc = description ?? page.description[lang];
 const currentProject =
   view === 'projects' ? projects.find((p) => p.id === detail) : undefined;
@@ -65,7 +70,12 @@ const schema = {
       jobTitle: [profile.role[lang], profile.serviceRole[lang]],
       url: Astro.site?.href,
       image: new URL('/images/julian-840.webp', Astro.site).href,
-      sameAs: [profile.github, profile.linkedin, profile.xing, profile.freelancermap],
+      sameAs: [
+        profile.github,
+        profile.linkedin,
+        profile.xing,
+        profile.freelancermap,
+      ],
       knowsAbout,
       hasOccupation: {
         '@type': 'Occupation',
@@ -172,7 +182,7 @@ const schema = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{pageTitle} · Julian Tracht</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={desc} />
     {notFound ? (
       <meta name="robots" content="noindex" />
@@ -202,7 +212,7 @@ const schema = {
       </>
     )}
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={`${pageTitle} · Julian Tracht`} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_GB'} />
@@ -330,7 +340,9 @@ const schema = {
             ))}
           </nav>
           <div class="sidebar-note">
-            <a href="https://tracht-digital.de">Tracht Digital Solutions<span aria-hidden="true"> ↗</span></a>
+            <a href="https://tracht-digital.de">
+              Tracht Digital Solutions<span aria-hidden="true"> ↗</span>
+            </a>
           </div>
         </div>
       </aside>
@@ -346,12 +358,8 @@ const schema = {
     <footer>
       <span>© {new Date().getUTCFullYear()} Julian Tracht</span>
       <div>
-        <a href={LEGAL_LINKS.imprint}>
-          {copy('shell-legal-notice', lang)}
-        </a>
-        <a href={LEGAL_LINKS.privacy}>
-          {copy('shell-privacy', lang)}
-        </a>
+        <a href={LEGAL_LINKS.imprint}>{copy('shell-legal-notice', lang)}</a>
+        <a href={LEGAL_LINKS.privacy}>{copy('shell-privacy', lang)}</a>
         <a href={LEGAL_LINKS.accessibility}>
           {copy('shell-accessibility', lang)}
         </a>

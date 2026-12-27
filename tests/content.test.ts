@@ -12,6 +12,7 @@ import {
   focusAreas,
   views,
 } from '../src/data/content';
+import { documentTitle, TITLE_LIMIT } from '../src/data/documentTitle';
 import { focusProjects } from '../src/data/focusProjects';
 import { NEUTRAL_TECH, TECH_EN, techLabel } from '../src/data/techLabels';
 test('content is valid, complete and only approved projects ship', () => {
@@ -67,13 +68,22 @@ test('titles lead with the search term and stay distinct and short', () => {
     ...focusAreas.flatMap((a) => [a.seoTitle.de, a.seoTitle.en]),
   ];
   assert.equal(new Set(titles).size, titles.length);
-  // "<title> · Julian Tracht" stays within what a result shows.
-  for (const t of titles) assert.ok(t.length + 16 <= 75, t);
+  for (const t of titles) assert.ok(documentTitle(t).length <= TITLE_LIMIT, t);
   for (const a of focusAreas)
     for (const lang of ['de', 'en'] as const) {
       assert.ok(a.seoDescription[lang].length <= 160, a.id);
       assert.match(a.seoTitle[lang], /^Freelance /);
     }
+});
+test('a title names section and owner only while they fit', () => {
+  assert.equal(
+    documentTitle('WParted', 'Projekte'),
+    'WParted · Projekte · Julian Tracht',
+  );
+  const medium = 'x'.repeat(48);
+  assert.equal(documentTitle(medium, 'Projekte'), `${medium} · Julian Tracht`);
+  const long = 'x'.repeat(60);
+  assert.equal(documentTitle(long, 'Projekte'), long);
 });
 test('focus pages list matching client and employer work first', () => {
   const dotnet = focusAreas.find((a) => a.id === 'csharp-dotnet')!;
