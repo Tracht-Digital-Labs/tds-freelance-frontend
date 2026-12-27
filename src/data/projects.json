@@ -263,22 +263,22 @@
           "en": "Concept"
         },
         "text": {
-          "de": "Der Shop präsentiert Hardware, Netzwerk und Software für die Digitalisierung im Betrieb. Die Produktdarstellung ergänzt Herstellerinformationen um eine eigene Einordnung.",
-          "en": "The shop presents hardware, networking and software for business digitalisation. Product presentation complements manufacturer information with my own assessment."
+          "de": "Der Shop zeigt digitale Leistungen in beschriebenen Paketen: Webauftritt, E-Mail und Domain, SEO, Wartung, Schulungen und Barrierefreiheit. Jede Leistung hat eine eigene Seite, dazu kommen Technikprodukte mit meiner Einschätzung.",
+          "en": "The shop presents digital services in described packages: websites, email and domains, SEO, maintenance, training and accessibility. Every service has its own page, alongside hardware with my own assessment."
         }
       },
       {
         "title": {
-          "de": "Einordnung",
-          "en": "Context"
+          "de": "Bedienung",
+          "en": "Use"
         },
         "text": {
-          "de": "Die Referenz wird auf der TDS-Hauptwebsite als eigenes Projekt geführt. Der Webauftritt zeigt den Produktkatalog und seine Einordnung für die Digitalisierung im Betrieb.",
-          "en": "The TDS website lists this as my own project. The website presents the catalogue and its role in business digitalisation."
+          "de": "Kategorien, Suche und Filter führen zum passenden Angebot. Ein Preisrechner stellt Leistungen zusammen, Preise lassen sich brutto oder netto anzeigen. Wer Fragen hat, stellt direkt aus dem Shop eine unverbindliche Anfrage.",
+          "en": "Categories, search and filters lead to the right offer. A price calculator combines services, and prices can be shown including or excluding VAT. Questions go straight from the shop into a non-binding enquiry."
         }
       }
     ],
-    "image": "/images/projects/tdshop-2611e.webp",
+    "image": "/images/projects/tdshop-2612.webp",
     "website": "https://shop.tracht-digital.de/",
     "careerId": "tracht-digital-solutions",
     "imageWidth": 960,
@@ -329,12 +329,12 @@
           "en": "Design & use"
         },
         "text": {
-          "de": "Die Demo macht Navigation, Inhaltsstruktur und Bedienung konkret erlebbar. Namen und dargestellte Geschäftsinhalte gehören zur Beispielgestaltung.",
-          "en": "The demo makes navigation, content structure and interaction tangible. Names and business content are part of the example design."
+          "de": "Rechtsgebiete, Anwälte, Aktuelles, Karriere und Kontakt stehen auf einer Seite. Am Rechner fahren die Rechtsgebiete beim Scrollen seitlich durch. Das Anfrageformular zeigt nur eine Beispielbestätigung.",
+          "en": "Practice areas, lawyers, news, careers and contact share one page. On a desktop the practice areas move sideways while scrolling. The enquiry form only shows a sample confirmation."
         }
       }
     ],
-    "image": "/images/projects/demo1-2611e.webp",
+    "image": "/images/projects/demo1-2612.webp",
     "website": "https://demo1.tracht-digital.de/",
     "careerId": "tracht-digital-solutions",
     "imageWidth": 960,
@@ -385,8 +385,8 @@
           "en": "Design & use"
         },
         "text": {
-          "de": "Die Demo macht Navigation, Inhaltsstruktur und Bedienung konkret erlebbar. Namen und dargestellte Geschäftsinhalte gehören zur Beispielgestaltung.",
-          "en": "The demo makes navigation, content structure and interaction tangible. Names and business content are part of the example design."
+          "de": "Suche, Filter, Größenwahl, Warenkorb und Checkout lassen sich auf Deutsch und Englisch durchspielen. Der Kauf endet in einer Beispielbestätigung, ohne Zahlung und ohne Bestellung.",
+          "en": "Search, filters, size selection, cart and checkout can be tried in German and English. The purchase ends in a sample confirmation, with no payment and no order."
         }
       }
     ],
@@ -441,12 +441,12 @@
           "en": "Design & use"
         },
         "text": {
-          "de": "Die Demo macht Navigation, Inhaltsstruktur und Bedienung konkret erlebbar. Namen und dargestellte Geschäftsinhalte gehören zur Beispielgestaltung.",
-          "en": "The demo makes navigation, content structure and interaction tangible. Names and business content are part of the example design."
+          "de": "Aufgaben freigeben, Vorgänge anlegen, Nachrichten lesen und Belege prüfen: Die Arbeitsabläufe lassen sich im Browser ausprobieren. Eingaben bleiben im Fenster und verschwinden beim Neuladen.",
+          "en": "Approve tasks, create cases, read messages and check invoices: the workflows can be tried in the browser. Input stays in the window and disappears on reload."
         }
       }
     ],
-    "image": "/images/projects/demo3-2611e.webp",
+    "image": "/images/projects/demo3-2612.webp",
     "website": "https://demo3.tracht-digital.de/",
     "careerId": "tracht-digital-solutions",
     "imageWidth": 960,
@@ -493,7 +493,7 @@
         }
       }
     ],
-    "image": "/images/projects/demo4-2611e.webp",
+    "image": "/images/projects/demo4-2612.webp",
     "imageWidth": 960,
     "imageHeight": 600,
     "website": "https://demo4.tracht-digital.de/"
@@ -815,8 +815,8 @@
           "en": "Idea"
         },
         "text": {
-          "de": "Die Karte steht oben wie eine gedruckte Visitenkarte im Format 85 × 55 mm. Darunter liegen Anrufen, WhatsApp und E-Mail, dann Leistungen, Projekte, Shop, Ratgeber und dieses Profil.",
-          "en": "The card sits at the top like a printed business card in the 85 × 55 mm format. Below it are call, WhatsApp and email, then services, projects, shop, guides and this profile."
+          "de": "Die Karte steht oben wie eine gedruckte Visitenkarte im Format 85 × 55 mm. Darunter liegen drei Gruppen: direkter Kontakt, die Seiten des Unternehmens und meine Profile.",
+          "en": "The card sits at the top like a printed business card in 85 × 55 mm format. Three groups follow: direct contact, the company pages and my profiles."
         }
       },
       {
@@ -830,7 +830,7 @@
         }
       }
     ],
-    "image": "/images/projects/digitale-visitenkarte-2611e.webp",
+    "image": "/images/projects/digitale-visitenkarte-2612.webp",
     "website": "https://tracht-digital.de/visitenkarte",
     "careerId": "tracht-digital-solutions",
     "imageWidth": 1440,
@@ -1176,8 +1176,8 @@
       "en": "Open source · AI tooling"
     },
     "stage": {
-      "de": "Version 0.6.2, veröffentlicht",
-      "en": "Version 0.6.2, released"
+      "de": "Version 0.6.4, veröffentlicht",
+      "en": "Version 0.6.4, released"
     },
     "role": {
       "de": "Entwicklung · Open Source von Tracht Digital Solutions",
@@ -1269,8 +1269,8 @@
           "en": "Status and limits"
         },
         "text": {
-          "de": "Die Android-App findet Server per HTTPS, meldet sich mit einem persönlichen Zugangstoken an und zeigt eine Repository-Liste mit Aktualisieren und Abmelden. Zugangsdaten bleiben nur für die Sitzung im Speicher. Issues, Pull Requests, Benachrichtigungen und Offline-Speicher folgen als nächste Ausbaustufen. Entwickelt wird in Gitea mit eigener CI, der Quellcode liegt öffentlich auf GitHub.",
-          "en": "The Android app discovers servers over HTTPS, signs in with a personal access token and shows a repository list with refresh and sign-out. Credentials stay in memory for the session only. Issues, pull requests, notifications and offline storage are the next stages. Development runs in Gitea with its own CI; the source code is public on GitHub."
+          "de": "Die Android-App meldet sich per Zugangstoken oder OAuth an und zeigt Repositories mit Branches, Ordnern und Textdateien. Issues und Pull Requests lassen sich anlegen, bearbeiten und kommentieren, der Posteingang zeigt die Gitea-Benachrichtigungen. Die Wear-OS-App hat einen eigenen Posteingang mit kurzen Vorschauen. Abnahmetests auf echten Geräten stehen noch aus. Entwicklung und CI laufen öffentlich auf GitHub.",
+          "en": "The Android app signs in with an access token or OAuth and shows repositories with branches, folders and text files. Issues and pull requests can be created, edited and commented on, and the inbox lists Gitea notifications. The Wear OS app has its own inbox with short previews. Acceptance tests on real devices are still open. Development and CI run publicly on GitHub."
         }
       }
     ]
@@ -1405,8 +1405,8 @@
       "en": "Open source · Web platform"
     },
     "stage": {
-      "de": "Version 0.1.4, Startsystem ohne Produktionsfreigabe",
-      "en": "Version 0.1.4, starter system without production release"
+      "de": "Version 0.1.5, Startsystem ohne Produktionsfreigabe",
+      "en": "Version 0.1.5, starter system without production release"
     },
     "role": {
       "de": "Konzeption & Entwicklung · Eigenes Projekt",
