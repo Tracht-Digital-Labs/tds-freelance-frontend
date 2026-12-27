@@ -12,7 +12,7 @@ records at build time.
 
 Node 24, an authorized private-package credential and npm 11 are required.
 See [INSTALL.md](INSTALL.md). Run `npm ci`, `npm run dev`, then `npm run quality`.
-CI builds on main and pull requests; production is **manual only**.
+CI builds pull requests and main; every push to main also goes to production.
 
 ## Features
 
@@ -24,7 +24,7 @@ CI builds on main and pull requests; production is **manual only**.
 - Local fonts, responsive portrait, search/category/context/evidence filters,
   credential gallery, native accessible dialogs and progressive enhancement.
 - Canonicals, language pairs, sitemap, social previews, semantic HTML and JSON-LD.
-- Manual release pipeline with quality gates, release branch,
+- Automatic release pipeline with quality gates, release branch,
   secret webhook and live commit/route checks.
 
 ## Documentation
@@ -49,7 +49,7 @@ Private package source, CV PDFs and certificate PDFs must never be committed.
 ## Release status
 
 The source implementation is separate from the production site. Production
-goes out on the manual Release button and needs the hosting configuration and
+goes out on every push to main and needs the hosting configuration and
 credentials described in DEPLOYMENT.md. A successful local build is not proof
 of deployment. Further project references require individual publication approval.
 

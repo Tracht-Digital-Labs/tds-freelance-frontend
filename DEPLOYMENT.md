@@ -3,9 +3,9 @@
 ## Current boundary
 
 Source lives at `Tracht-Digital-Labs/tds-freelance-frontend`, default branch
-`main`. This is a static Astro site, not a Passenger/Node application. Main pushes
-and PRs run quality.yml and upload the static build; **they do not deploy**.
-Only manual `release.yml` publishes `release` and calls a hosting webhook.
+`main`. This is a static Astro site, not a Passenger/Node application. PRs run
+quality.yml and upload the static build; they do not deploy. Every push to main
+runs `release.yml`, which publishes `release` and calls a hosting webhook.
 
 ## Required hosting configuration
 
@@ -44,8 +44,8 @@ Only manual `release.yml` publishes `release` and calls a hosting webhook.
    the main-domain privacy notice covers the portfolio's subdomain, static hosting
    logs and preference storage. The live notice was reachable but did not explicitly
    mention `freelance.tracht-digital.de` on 13 October 2026; coverage needs review.
-2. Press the manual Release button on main, like on the other TDS sites: no
-   commit input and no approval step. It reruns the complete checks and uploads
+2. Merge to main (or press the Release button). There is no commit input and no
+   approval step. The workflow runs the complete checks and uploads
    the exact checked build. A failed gate cannot deploy.
 3. The job checks that the HTTPS webhook secret exists before it updates the
    release branch.
@@ -63,7 +63,7 @@ A webhook failure or a stale/missing live stamp fails the workflow after the bra
 may already have changed. Check the host's Git deployment log, target directory,
 TLS and cache settings. Do not assume that failure means the old site is still live.
 
-To roll back, revert the commit on main and press the same button. It rebuilds
+To roll back, revert the commit on main. The push rebuilds
 and verifies that source before publishing. Alternatively restore the saved static artifact through
 the host's deployment facility and compare its stamp. Verify all routes again.
 
