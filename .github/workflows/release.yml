@@ -1,8 +1,12 @@
-name: Release → release branch (manual)
+name: Release → release branch
 
-# Production, ONLY on the manual Actions button, like the other TDS sites: the
-# button builds main and goes live, with no commit input and no approval step.
+# Production deploy on every push to main (docs-only pushes excepted) and on the
+# manual button. quality.yml runs first; a failed gate cannot deploy.
+
 on:
+  push:
+    branches: [main]
+    paths-ignore: ['*.md', 'docs/**']
   workflow_dispatch:
 permissions:
   contents: read

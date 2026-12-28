@@ -13,7 +13,7 @@
   standalone public portfolio. Its account gates and APIs are deliberately absent.
 - The blog/tools sources demonstrate the token/surface split and local fonts.
   Their CMS, advertising, account and SSR infrastructure is unnecessary here.
-- Existing Actions publish a manually built release and notify a host webhook.
+- Existing Actions publish a checked release and notify a host webhook.
   The portfolio copies the principle, not the SSR/Passenger release tree.
 - CVs in DE/EN agree on four roles and education. Original certificate documents
   supply exact learning-path titles, issuers and dates. No proficiency levels

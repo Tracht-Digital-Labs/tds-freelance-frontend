@@ -16,7 +16,7 @@ Chrome; Linux needs `npx playwright install --with-deps chromium`.
   no third-party script.
 - Keep all confidential research outside tracked files. Never publish projects automatically.
 - Use only confirmed proficiency levels. No invented metrics, quotes or customer screenshots.
-- Production goes out only on the manual Release button; never run release from a normal push.
+- Every push to `main` goes to production through `release.yml` after the quality gates (docs-only pushes excepted).
 - Native interactions must remain usable without JS; respect reduced motion and focus.
 - Any `dialog` must declare `margin:auto`.
 - Follows the TDS quality standard (`../tds-ops/standards/quality.md`): no AI slop, clean code.
