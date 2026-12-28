@@ -26,8 +26,8 @@ const entry = detail
   : undefined;
 const title = area
   ? area.seoTitle[lang]
-  : entry &&
-    `${'company' in entry ? entry.company : entry.title[lang]} · ${views.find((v) => v.id === id)!.title[lang]}`;
+  : entry && ('company' in entry ? entry.company : entry.title[lang]);
+const section = entry && views.find((v) => v.id === id)!.title[lang];
 const description = area ? area.seoDescription[lang] : entry?.summary[lang];
 ---
 
@@ -36,6 +36,7 @@ const description = area ? area.seoDescription[lang] : entry?.summary[lang];
   view={id}
   detail={detail}
   title={title}
+  section={section}
   description={description}
 >
   <View lang={lang} view={id} detail={detail} />
