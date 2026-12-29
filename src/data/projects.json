@@ -961,8 +961,8 @@
       "en": "Pi Imager for Android"
     },
     "summary": {
-      "de": "Meine freie Android-App, die Raspberry-Pi-Images ohne PC und ohne Root über USB-OTG schreibt.",
-      "en": "My free Android app that writes Raspberry Pi images over USB OTG, with no PC and no root."
+      "de": "Mit meiner freien Android-App flashen Sie einen Raspberry Pi schnell und mobil vom Handy aus, über USB-OTG, ohne PC und ohne Root.",
+      "en": "My free Android app for flashing a Raspberry Pi quickly and on the go from your phone, over USB OTG, with no PC and no root."
     },
     "category": {
       "de": "Open Source · Android-App",
